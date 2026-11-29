@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T13:40:51.786Z",
-  "checkedAt": "2026-11-29T13:40:51.786Z",
-  "lastSuccessfulAt": "2026-11-29T13:40:51.786Z",
+  "generatedAt": "2026-11-29T13:45:29.946Z",
+  "checkedAt": "2026-11-29T13:45:29.946Z",
+  "lastSuccessfulAt": "2026-11-29T13:45:29.946Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 17 条最近快照",
   "sourceCount": 24,
-  "sourceFailures": 3,
+  "sourceFailures": 4,
   "sourceHealth": [
     {
       "name": "西安交通大学学术资源平台",
@@ -65,8 +65,9 @@
     },
     {
       "name": "陕汽控股人才招聘",
-      "status": "ok",
-      "items": 37
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ETIMEDOUT）。"
     },
     {
       "name": "交大青年之声",
