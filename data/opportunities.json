@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T00:36:36.400Z",
-  "checkedAt": "2026-11-29T00:36:36.400Z",
-  "lastSuccessfulAt": "2026-11-29T00:36:36.400Z",
+  "generatedAt": "2026-11-29T13:40:51.786Z",
+  "checkedAt": "2026-11-29T13:40:51.786Z",
+  "lastSuccessfulAt": "2026-11-29T13:40:51.786Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 19 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 17 条最近快照",
   "sourceCount": 24,
-  "sourceFailures": 4,
+  "sourceFailures": 3,
   "sourceHealth": [
     {
       "name": "西安交通大学学术资源平台",
@@ -65,9 +65,8 @@
     },
     {
       "name": "陕汽控股人才招聘",
-      "status": "failed",
-      "items": 0,
-      "error": "来源网络请求失败（ETIMEDOUT）。"
+      "status": "ok",
+      "items": 37
     },
     {
       "name": "交大青年之声",
@@ -117,7 +116,7 @@
     {
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 125
+      "items": 126
     },
     {
       "name": "西安市体育局公开活动",
@@ -132,7 +131,7 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 8,
+  "geocodeRemaining": 0,
   "items": [
     {
       "id": "op-2e01be15e09b9a2c96bbff3e8b9e3be7cfd46a73532b386cf7a8e36872176c15",
@@ -419,31 +418,6 @@
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
     },
     {
-      "id": "op-0ff3c50b600b66f24fbc93ada75e04434a68653e24fecdf3922d201506093b1d",
-      "type": "lecture",
-      "title": "【泓理论坛第六十一期】——非线性光场调控物理与应用",
-      "description": "主讲：陈险峰。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1795838400,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "兴庆校区仲英楼B241...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7036.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7036.htm"
-    },
-    {
       "id": "op-5a3b3ef538ee81c8758ff30973eeaffb4cc0db9cbfc974221905955daad4af4b",
       "type": "workshop",
       "title": "攀登计划 | 西安交通大学2026“攀登计划”AI训练营报名开启",
@@ -545,32 +519,6 @@
       "sourceName": "交大西迁博物馆主题活动",
       "sourceUrl": "https://jdxqmuseum.xjtu.edu.cn/info/1039/1546.htm",
       "registrationUrl": "https://jdxqmuseum.xjtu.edu.cn/info/1039/1546.htm"
-    },
-    {
-      "id": "op-d3e49a3cd38789997a4ede708c02d1365b1e436462b8028dc00d3ce61d4a4afb",
-      "type": "lecture",
-      "title": "【陕图讲坛】2026年11月28日（周六）下午：青赤黄白黑：大地原色与中国古人的色彩哲学",
-      "description": "讲 题：青赤黄白黑：大地原色与中国古人的色彩哲学 主 讲 人：张乐 西安美术学院跨媒体艺术系教授 时间：2026年11月28日（周六）14:30 地点：陕西省图书馆(长安路馆区) 报告厅 主办：陕西省图书馆（陕西省古籍保护中心） 温馨提示 1. 听讲需预约，预约成功者请提前10分钟，扫码签到入场； 2.会场于讲座开始前半小时开放。迟到超30分钟，不予入场； 3.一些爆款讲座，无法保证每位入场听众都有座位，敬请谅解； 4.进入会场后请将手机调至静音模式，保持安静； 5. 请勿携带各类食品及有色饮料入场； 6. 65岁以上老年读者、持残疾证人士，可凭有效证件现场登记入场。名额有限，额满即止。 7. 儿童凭家长预约信息入场，不另占座位。不建议6岁以下小童参加； 8. 未经允许，严禁私自摄像、录音、直播。且不得将讲座课件发布至网络平台，感谢您对知识产权的保护。 预约方式，扫码获悉",
-      "organizer": "陕西省图书馆",
-      "category": "公益讲座",
-      "tags": [
-        "陕西省图书馆",
-        "公益讲座"
-      ],
-      "startsAt": 1795847400,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "陕西省图书馆(长安路馆区) 报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": "4d89b7fe9a0f6772816ef17681d0ff536cf65ba63ee7461bc4a39caf356edff3",
-      "feeType": "unknown",
-      "sourceName": "陕西省图书馆活动预告",
-      "sourceUrl": "https://www.sxlib.org.cn/hd/hdyg/stjt/202610/t20261030_1183287.html",
-      "registrationUrl": "https://www.sxlib.org.cn/hd/hdyg/stjt/202610/t20261030_1183287.html"
     },
     {
       "id": "op-23be06f1189c78de4bc9b368b02c7c63af7e8dcc2e486d7356ffc70f0d6750f7",
