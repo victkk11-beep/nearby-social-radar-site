@@ -1,10 +1,10 @@
-const CACHE_NAME = "nearby-social-radar-public-v3";
+const CACHE_NAME = "nearby-social-radar-public-v2";
 const scopeUrl = new URL(self.registration.scope);
 const snapshotUrl = new URL("data/opportunities.json", scopeUrl);
 const appShell = [
   "",
-  "styles.css?v=20261129-accessibility",
-  "app.js?v=20261129-accessibility",
+  "styles.css?v=20261015-theme",
+  "app.js?v=20261016-offline",
   "manifest.webmanifest",
   "icon.svg",
   "covers/competition.webp",
@@ -62,14 +62,6 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (["script", "style"].includes(request.destination)) {
-    event.respondWith(fetch(request).then(async (response) => {
-      if (response.ok) await (await caches.open(CACHE_NAME)).put(request, response.clone());
-      return response;
-    }).catch(async () => (await (await caches.open(CACHE_NAME)).match(request)) || Response.error()));
-    return;
-  }
-
   if (request.destination) {
     event.respondWith(caches.open(CACHE_NAME).then(async (cache) => {
       const cached = await cache.match(request);
@@ -80,4 +72,3 @@ self.addEventListener("fetch", (event) => {
     }));
   }
 });
-

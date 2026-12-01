@@ -15,13 +15,6 @@ let sessionCenter = null;
 let view = "list";
 const GCJ_PI = Math.PI;
 const themeToggle = $("#theme-toggle");
-const motionToggle = $("#motion-toggle");
-if (motionToggle) motionToggle.addEventListener("click", () => {
-  const paused = motionToggle.getAttribute("aria-pressed") !== "true";
-  motionToggle.setAttribute("aria-pressed", String(paused));
-  motionToggle.textContent = paused ? "播放图片滚动" : "暂停图片滚动";
-  document.querySelector(".story-marquee")?.classList.toggle("paused", paused);
-});
 function setTheme(theme) { document.documentElement.dataset.theme = theme; try { localStorage.setItem("nearby-social-radar:theme", theme); } catch {} const dark = theme === "dark"; themeToggle?.setAttribute("aria-label", dark ? "切换到暖白主题" : "切换到暗色主题"); themeToggle?.setAttribute("aria-pressed", String(dark)); document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#0a090c" : "#fbfaf7"); }
 if (themeToggle && document.documentElement.dataset.theme === "dark") setTheme("dark");
 themeToggle?.addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T15:58:25.418Z",
-  "checkedAt": "2026-11-30T15:58:25.418Z",
-  "lastSuccessfulAt": "2026-11-30T15:58:25.418Z",
+  "generatedAt": "2026-12-01T08:57:44.752Z",
+  "checkedAt": "2026-12-01T08:57:44.752Z",
+  "lastSuccessfulAt": "2026-12-01T08:57:44.752Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 18 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 14 条最近快照",
   "sourceCount": 24,
   "sourceFailures": 3,
   "sourceHealth": [
@@ -30,7 +30,7 @@
     {
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 98
+      "items": 10
     },
     {
       "name": "西安交大能动学院就业实践",
@@ -116,7 +116,7 @@
     {
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 125
+      "items": 126
     },
     {
       "name": "西安市体育局公开活动",
@@ -131,85 +131,8 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 0,
+  "geocodeRemaining": 1,
   "items": [
-    {
-      "id": "op-cc1ca4bd9789190191720f9cddbcdd2daddfd82e163dc21fdf94fe638bd25332",
-      "type": "recruitment",
-      "title": "民政部所属单位2027年度第一批高校毕业生招聘宣讲会",
-      "description": "校内招聘会。时间：2026-11-30 10:10:00 至 2026-11-30 12:00:00。地点或参与方式：涵英楼5-1E107。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796004600,
-      "endsAt": 1796011200,
-      "registrationDeadline": null,
-      "venueName": "涵英楼5-1E107",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=094e851788f343aaab8428459d69de9d",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=094e851788f343aaab8428459d69de9d"
-    },
-    {
-      "id": "op-d6245e8b32d87a3aadee6befe6446006d694e331f83a0f79befdcf4d8306ab32",
-      "type": "lecture",
-      "title": "Infectious diseases across scales: from transmission mechanisms to mobility networks",
-      "description": "主讲：Renato Casagrandi。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796011200,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "西安交通大学数学与...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7042.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7042.htm"
-    },
-    {
-      "id": "op-f261e7e8969bd8843cf69052561fcbecd832cd70ac0620f3aab376b06594e148",
-      "type": "recruitment",
-      "title": "2026年和田地区“才聚和田·智汇玉都”招才引智政策宣讲会",
-      "description": "校内招聘会。时间：2026-11-30 15:00:00 至 2026-11-30 17:00:00。地点或参与方式：就创中心204报告厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796022000,
-      "endsAt": 1796029200,
-      "registrationDeadline": null,
-      "venueName": "就创中心204报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=e425c1cca716472c86cc9a2c04a5bdf9",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=e425c1cca716472c86cc9a2c04a5bdf9"
-    },
     {
       "id": "op-7717cea689f44a19aacc9975355e06f2a1fd2c5bc35da8fe1e297b22b4bebc7a",
       "type": "recruitment",
@@ -254,9 +177,9 @@
       "venueName": "敏行楼1-3059",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 34.250812,
+      "longitude": 108.661243,
+      "coordinateSystem": "gcj02",
       "feeType": "free",
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=fb1c7ac99fa24f62945fbe145b373efe",
@@ -306,9 +229,9 @@
       "venueName": "涵英楼5-2W204",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 34.255931,
+      "longitude": 108.655364,
+      "coordinateSystem": "gcj02",
       "feeType": "free",
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=10e2dfd2489743ec86ec869ddcc1334a",
@@ -332,9 +255,9 @@
       "venueName": "西安交通大学-雁塔校区505体育馆",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 34.242425,
+      "longitude": 108.644175,
+      "coordinateSystem": "gcj02",
       "feeType": "free",
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05",
@@ -358,9 +281,9 @@
       "venueName": "敏行楼1-3052",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 34.250812,
+      "longitude": 108.661243,
+      "coordinateSystem": "gcj02",
       "feeType": "free",
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=2ffa37324f4849a5ad915fd135f2c164",
@@ -442,30 +365,6 @@
       "sourceName": "钱学森学院官方活动",
       "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
-    },
-    {
-      "id": "op-5a3b3ef538ee81c8758ff30973eeaffb4cc0db9cbfc974221905955daad4af4b",
-      "type": "workshop",
-      "title": "攀登计划 | 西安交通大学2026“攀登计划”AI训练营报名开启",
-      "description": "西安交通大学 “攀登计划”AI训练营 从AI使用者迈向AI创造者 10亿token，10000积分，等你来领! 为推进人工智能通识教育与创新创业实践，西安交通大学2026年「攀登计划」AI训练营将于即日起开放报名。训练营由西安交通大学团委、学工部、研工部、科技园与科大讯飞集团 AI 大学堂联合主办，面向全体在校学生（本科、硕士、博士），不限年级、不限专业，围绕 AI Agent、Skill 开发、RAG 三大技术方向设置四个主题训练营，由讯飞技术专家与一线工程师授课。学员完成课程学习并提交实操成果，符合要求后可获西安交通大学与科大讯飞AI大学堂联合认证的结营证书，报名即享算力与产品积分支持。 01活动概览 活动名称：西安交通大学2026年「攀登计划」AI训练营。 活动时间：即日起至11月30日（共21天）。 参加对象：西安交通大学全体在校学生（本科、硕士、博士），不限年级、不限专业，均可报名参加。 报名要求：无需软件开发基础；仅「RAG 实战训练营」要求具备基础编程能力。 训练营设置：四个主题训练营，单个训练营 4 课时，RAG 实战训练营 8 课时。 学习方式：线上课程学习与实操任务提交，报名后领取算力及产品积分。 营员评优：需参加后续线下黑客松，根据任务完成情况评选AI训练营优秀营员。 报名方式：登录活动官方页面在线报名，详见本文第六部分。 02四大主题训练营 每名学员可选择1-2个训练营报名，累计学习课时不少于8小时。 训练营1 行业研究与金融投研训练营 训练营2 办公提效训练营 训练营3 开发实战训练营 训练营4 RAG实战训练营 选营建议 1、拟从事行业研究、投研工作：行业研究与金融投研训练营； 2、希望提升学习与办公效率：办公提效训练营； 3、有工具开发需求、希望把重复工作封装为Skill：Skill开发实战训练营； 4、计算机相关专业、希望参与企业级项目：RAG实战训练营。 03学习流程与证书发放 从选择到实践，从学习到认证，四步开启你的 AI 进阶之路。 1选择训练营并报名 根据专业背景与学习兴趣选择1-2 个训练营，累计学习课时不少于8小时。 2领取算力与产品积分 报名后可领取 算力及 AI Agent 产品积分，用于课程实操与作品开发。 3完成课程学习 跟随讯飞技术专家完成全部课程，每节视频有效播放时长须达到总时长的 80%。 4提交实操任务 提交实操作品，审核通过后获得结营证书；优秀作品另行评选并给予奖励。 证书发放要求 完成以下任一任务，即可领取西安交通大学与科大讯飞 AI 大学堂联合认证的结营证书： ①完成前3门训练营中的任意2门； ②完成RAG实战训练营。 说明：各训练营实操通关任务须审核通过；每节视频有效播放时长须达到总时长的80%，整营课程全部完成后方计入课时。 04报名权益 10亿Token 星火 Spark-X2.5 免费算力额度，覆盖课程实操、作品开发与反复调试。 结营证书 实习推荐 表现优异的学员有机会获得科大讯飞实习邀约。 硬件奖品 面向优秀学员评选发放，结营后 15 个工作日内寄出。 05心愿Skill，帮你实现！ 面向全校学生，征集希望拥有的 AI Skill： 为使训练营成果更贴近同学们的实际需求，本次训练营同步开展 Skill 需求征集。全校学生均可提交希望拥有的 AI Skill，并说明希望由 AI 承担的具体工作。征集结束后，组织方将对需求进行汇总与评议，呼声较高的需求由 Skill 开发实战训练营学员组队认领，在讯飞技术专家指导下开发，成果于结营后向全校学生开放共享。 参考需求方向 · 课程课件自动整理、提炼课堂重点 · 校园活动策划方案、宣传文案生成 · 日程规划、待办清单与复习计划自动编排 · 活动录音转写、整理活动纪要 · 社团报名表、活动问卷自动汇总分析 （以上仅为示例） 征集截",
-      "organizer": "交大青年之声",
-      "category": null,
-      "tags": [
-        "西安交通大学"
-      ],
-      "startsAt": 1796011200,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "交大青年之声",
-      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4794",
-      "registrationUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4794"
     },
     {
       "id": "op-023edd6b50b270c56b19257be1bc6719a9b678f23f2651569ce2aea2ddbab533",
