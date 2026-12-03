@@ -1,66 +1,138 @@
 {
-  "generatedAt": "2026-12-03T09:27:25.017Z",
-  "checkedAt": "2026-12-03T09:27:25.017Z",
-  "lastSuccessfulAt": "2026-12-03T09:27:25.017Z",
-  "status": "healthy",
-  "statusMessage": "6 条活动已同步",
-  "sourceCount": 0,
-  "sourceFailures": 0,
-  "sourceHealth": [],
-  "geocodeRemaining": 0,
+  "generatedAt": "2026-12-03T20:10:55.572Z",
+  "checkedAt": "2026-12-03T20:10:55.572Z",
+  "lastSuccessfulAt": "2026-12-03T20:10:55.572Z",
+  "status": "degraded",
+  "statusMessage": "部分来源采集失败，显示 6 条最近快照",
+  "sourceCount": 24,
+  "sourceFailures": 3,
+  "sourceHealth": [
+    {
+      "name": "西安交通大学学术资源平台",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "name": "西安交通大学通知公告",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "name": "西安交通大学研究生院通知",
+      "status": "ok",
+      "items": 22
+    },
+    {
+      "name": "西安交通大学本科生院通知",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "西安交通大学就业招聘日历",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "西安交大能动学院就业实践",
+      "status": "ok",
+      "items": 188
+    },
+    {
+      "name": "西安交大能动学院奖学金通知",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "name": "西安交大能动学院学生活动",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "隆基绿能职业发展",
+      "status": "ok",
+      "items": 121
+    },
+    {
+      "name": "陕鼓集团人才招聘",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ECONNREFUSED）。"
+    },
+    {
+      "name": "中国西电集团加入我们",
+      "status": "ok",
+      "items": 33
+    },
+    {
+      "name": "陕汽控股人才招聘",
+      "status": "ok",
+      "items": 37
+    },
+    {
+      "name": "交大青年之声",
+      "status": "ok",
+      "items": 31
+    },
+    {
+      "name": "陕西公共文化云·西安活动",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "name": "仲英书院官方活动",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "崇实书院官方活动",
+      "status": "ok",
+      "items": 32
+    },
+    {
+      "name": "南洋书院学生会活动",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "name": "彭康书院官方活动",
+      "status": "ok",
+      "items": 22
+    },
+    {
+      "name": "文治书院官方活动",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "励志书院官方活动",
+      "status": "ok",
+      "items": 20
+    },
+    {
+      "name": "钱学森学院官方活动",
+      "status": "ok",
+      "items": 28
+    },
+    {
+      "name": "交大新闻网·创新港活动",
+      "status": "ok",
+      "items": 125
+    },
+    {
+      "name": "西安市体育局公开活动",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+    },
+    {
+      "name": "西安市文物局公开活动",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+    }
+  ],
+  "geocodeRemaining": 1,
   "items": [
-    {
-      "id": "op-df61177f2b66da465450e56e4c13538e9f714349663bd6dcfeda566bcd7f0352",
-      "type": "recruitment",
-      "title": "潮奔黄海 才到盐城 盐城市校园人才招引宣讲会 西安地区专场",
-      "description": "校内招聘会。时间：2026-12-03 09:30:00 至 2026-12-03 11:30:00。地点或参与方式：涵英楼5-2W204。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796261400,
-      "endsAt": 1796268600,
-      "registrationDeadline": null,
-      "venueName": "涵英楼5-2W204",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=10e2dfd2489743ec86ec869ddcc1334a",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=10e2dfd2489743ec86ec869ddcc1334a"
-    },
-    {
-      "id": "op-b27f90c7077e4784a7a6d6b74a71cabd1902628656fc664aecfd27823c8cc15a",
-      "type": "recruitment",
-      "title": "第29届全国卫生健康人才招聘会",
-      "description": "组团招聘。时间：2026-12-03 14:00:00 至 2026-12-03 17:00:00。地点或参与方式：西安交通大学-雁塔校区505体育馆。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "组团招聘",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796277600,
-      "endsAt": 1796288400,
-      "registrationDeadline": null,
-      "venueName": "西安交通大学-雁塔校区505体育馆",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05"
-    },
     {
       "id": "op-827b782894c647a5a783c8149f1e09e932dd3a2e1a10e8b38e85bc1de261396d",
       "type": "recruitment",
@@ -130,9 +202,9 @@
       "venueName": "仲英楼材料学院第一...",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 33.976849,
+      "longitude": 109.233478,
+      "coordinateSystem": "gcj02",
       "feeType": "unknown",
       "sourceName": "西安交通大学学术资源平台",
       "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
@@ -162,6 +234,58 @@
       "sourceName": "钱学森学院官方活动",
       "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
+    },
+    {
+      "id": "op-df61177f2b66da465450e56e4c13538e9f714349663bd6dcfeda566bcd7f0352",
+      "type": "recruitment",
+      "title": "潮奔黄海 才到盐城 盐城市校园人才招引宣讲会 西安地区专场",
+      "description": "校内招聘会。时间：2026-12-03 09:30:00 至 2026-12-03 11:30:00。地点或参与方式：涵英楼5-2W204。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "校内招聘会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1796261400,
+      "endsAt": 1796268600,
+      "registrationDeadline": null,
+      "venueName": "涵英楼5-2W204",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=10e2dfd2489743ec86ec869ddcc1334a",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=10e2dfd2489743ec86ec869ddcc1334a"
+    },
+    {
+      "id": "op-b27f90c7077e4784a7a6d6b74a71cabd1902628656fc664aecfd27823c8cc15a",
+      "type": "recruitment",
+      "title": "第29届全国卫生健康人才招聘会",
+      "description": "组团招聘。时间：2026-12-03 14:00:00 至 2026-12-03 17:00:00。地点或参与方式：西安交通大学-雁塔校区505体育馆。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "组团招聘",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1796277600,
+      "endsAt": 1796288400,
+      "registrationDeadline": null,
+      "venueName": "西安交通大学-雁塔校区505体育馆",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05"
     }
   ],
   "center": {
