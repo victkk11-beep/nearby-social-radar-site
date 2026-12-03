@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T04:08:39.934Z",
-  "checkedAt": "2026-12-03T04:08:39.934Z",
-  "lastSuccessfulAt": "2026-12-03T04:08:39.934Z",
+  "generatedAt": "2026-12-03T09:19:03.935Z",
+  "checkedAt": "2026-12-03T09:19:03.935Z",
+  "lastSuccessfulAt": "2026-12-03T09:19:03.935Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 13 条最近快照",
   "sourceCount": 24,
-  "sourceFailures": 3,
+  "sourceFailures": 4,
   "sourceHealth": [
     {
       "name": "西安交通大学学术资源平台",
@@ -30,7 +30,7 @@
     {
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "name": "西安交大能动学院就业实践",
@@ -65,8 +65,9 @@
     },
     {
       "name": "陕汽控股人才招聘",
-      "status": "ok",
-      "items": 37
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ETIMEDOUT）。"
     },
     {
       "name": "交大青年之声",
@@ -186,32 +187,6 @@
       "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05"
     },
     {
-      "id": "op-431d75a623d6aae9916dd4d6773e6af20d516d92b5af7c432673071044af708b",
-      "type": "recruitment",
-      "title": "广州工业投资控股集团有限公司2027届校园招聘",
-      "description": "校内招聘会。时间：2026-12-03 14:10:00 至 2026-12-03 16:00:00。地点或参与方式：敏行楼1-3052。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796278200,
-      "endsAt": 1796284800,
-      "registrationDeadline": null,
-      "venueName": "敏行楼1-3052",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=2ffa37324f4849a5ad915fd135f2c164",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=2ffa37324f4849a5ad915fd135f2c164"
-    },
-    {
       "id": "op-827b782894c647a5a783c8149f1e09e932dd3a2e1a10e8b38e85bc1de261396d",
       "type": "recruitment",
       "title": "江西省2026年下半年产业链组团引才活动（100家）",
@@ -264,6 +239,31 @@
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=927a172d54cf4310aa4d138154392b2a"
     },
     {
+      "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
+      "type": "lecture",
+      "title": "周惠久论坛——界面工程与纳米电极优化用于碱性（海）水电解",
+      "description": "主讲：孙晓明。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
+      "tags": [
+        "西安交通大学",
+        "兴庆校区"
+      ],
+      "startsAt": 1796616000,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "仲英楼材料学院第一...",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm"
+    },
+    {
       "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
       "type": "online",
       "title": "钱学森学院与音乐教育中心联合举办 “寒冬战疫 钱音暖心”线上音乐会",
@@ -289,10 +289,10 @@
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
     },
     {
-      "id": "op-3810d7e2598135e278f31c1ebecd6b8d4c4f5c51e88ec00ccf34553c5a4ba9f2",
+      "id": "op-431d75a623d6aae9916dd4d6773e6af20d516d92b5af7c432673071044af708b",
       "type": "recruitment",
-      "title": "海口中学教师招聘",
-      "description": "校内招聘会。时间：2026-12-02 15:00:00 至 2026-12-02 16:00:00。地点或参与方式：敏行楼1-3059。",
+      "title": "广州工业投资控股集团有限公司2027届校园招聘",
+      "description": "校内招聘会。时间：2026-12-03 14:10:00 至 2026-12-03 16:00:00。地点或参与方式：敏行楼1-3052。",
       "organizer": "西安交通大学就业招聘日历",
       "category": "校内招聘会",
       "tags": [
@@ -300,19 +300,19 @@
         "校园招聘",
         "线下"
       ],
-      "startsAt": 1796194800,
-      "endsAt": 1796198400,
+      "startsAt": 1796278200,
+      "endsAt": 1796284800,
       "registrationDeadline": null,
-      "venueName": "敏行楼1-3059",
+      "venueName": "敏行楼1-3052",
       "city": "西安",
       "isOnline": false,
-      "latitude": 34.250812,
-      "longitude": 108.661243,
-      "coordinateSystem": "gcj02",
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
       "feeType": "free",
       "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=fb1c7ac99fa24f62945fbe145b373efe",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=fb1c7ac99fa24f62945fbe145b373efe"
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=2ffa37324f4849a5ad915fd135f2c164",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=2ffa37324f4849a5ad915fd135f2c164"
     },
     {
       "id": "op-25d27ca1a59ba0ec64ace871092821b8f85658312b824ff8cde16d6fbbd0ce8d",
