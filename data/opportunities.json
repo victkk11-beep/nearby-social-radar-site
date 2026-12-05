@@ -1,39 +1,262 @@
 {
-  "generatedAt": "2026-12-04T05:28:15.960Z",
-  "checkedAt": "2026-12-04T05:28:15.960Z",
-  "lastSuccessfulAt": "2026-12-04T05:28:15.960Z",
-  "status": "healthy",
-  "statusMessage": "5 条活动已同步",
-  "sourceCount": 0,
-  "sourceFailures": 0,
-  "sourceHealth": [],
+  "generatedAt": "2026-12-05T01:47:34.100Z",
+  "checkedAt": "2026-12-05T01:47:34.100Z",
+  "lastSuccessfulAt": "2026-12-05T01:47:34.100Z",
+  "status": "degraded",
+  "statusMessage": "部分来源采集失败，显示 7 条最近快照",
+  "sourceCount": 24,
+  "sourceFailures": 3,
+  "sourceHealth": [
+    {
+      "name": "西安交通大学学术资源平台",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "name": "西安交通大学通知公告",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "name": "西安交通大学研究生院通知",
+      "status": "ok",
+      "items": 22
+    },
+    {
+      "name": "西安交通大学本科生院通知",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "西安交通大学就业招聘日历",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "西安交大能动学院就业实践",
+      "status": "ok",
+      "items": 188
+    },
+    {
+      "name": "西安交大能动学院奖学金通知",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "name": "西安交大能动学院学生活动",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "隆基绿能职业发展",
+      "status": "ok",
+      "items": 121
+    },
+    {
+      "name": "陕鼓集团人才招聘",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ECONNREFUSED）。"
+    },
+    {
+      "name": "中国西电集团加入我们",
+      "status": "ok",
+      "items": 33
+    },
+    {
+      "name": "陕汽控股人才招聘",
+      "status": "ok",
+      "items": 37
+    },
+    {
+      "name": "交大青年之声",
+      "status": "ok",
+      "items": 31
+    },
+    {
+      "name": "陕西公共文化云·西安活动",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "name": "仲英书院官方活动",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "name": "崇实书院官方活动",
+      "status": "ok",
+      "items": 32
+    },
+    {
+      "name": "南洋书院学生会活动",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "name": "彭康书院官方活动",
+      "status": "ok",
+      "items": 22
+    },
+    {
+      "name": "文治书院官方活动",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "name": "励志书院官方活动",
+      "status": "ok",
+      "items": 20
+    },
+    {
+      "name": "钱学森学院官方活动",
+      "status": "ok",
+      "items": 28
+    },
+    {
+      "name": "交大新闻网·创新港活动",
+      "status": "ok",
+      "items": 127
+    },
+    {
+      "name": "西安市体育局公开活动",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+    },
+    {
+      "name": "西安市文物局公开活动",
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+    }
+  ],
   "geocodeRemaining": 0,
   "items": [
     {
-      "id": "op-b27f90c7077e4784a7a6d6b74a71cabd1902628656fc664aecfd27823c8cc15a",
-      "type": "recruitment",
-      "title": "第29届全国卫生健康人才招聘会",
-      "description": "组团招聘。时间：2026-12-03 14:00:00 至 2026-12-03 17:00:00。地点或参与方式：西安交通大学-雁塔校区505体育馆。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "组团招聘",
+      "id": "op-dfcfbf67d378c45845234224315b558259d8f27e035c53999935b16cc611b565",
+      "type": "lecture",
+      "title": "公共政策与管理学院“公共政策与发展”名家讲坛——以国际合作提升全球森林保护成效",
+      "description": "主讲：陈帅。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
       "tags": [
         "西安交通大学",
-        "校园招聘",
-        "线下"
+        "兴庆校区"
       ],
-      "startsAt": 1796277600,
-      "endsAt": 1796288400,
+      "startsAt": 1796443200,
+      "endsAt": null,
       "registrationDeadline": null,
-      "venueName": "西安交通大学-雁塔校区505体育馆",
+      "venueName": "兴庆校区文管大楼67...",
       "city": "西安",
       "isOnline": false,
+      "latitude": 34.241799,
+      "longitude": 108.981237,
+      "coordinateSystem": "gcj02",
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm"
+    },
+    {
+      "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
+      "type": "lecture",
+      "title": "周惠久论坛——界面工程与纳米电极优化用于碱性（海）水电解",
+      "description": "主讲：孙晓明。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
+      "tags": [
+        "西安交通大学",
+        "兴庆校区"
+      ],
+      "startsAt": 1796616000,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "仲英楼材料学院第一...",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": 33.976849,
+      "longitude": 109.233478,
+      "coordinateSystem": "gcj02",
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm"
+    },
+    {
+      "id": "op-d1dad1164e4a94af7539cea4b267a0a8eadc7060e0ef22f24bd7ad22e777a53e",
+      "type": "lecture",
+      "title": "学术生存与发展：国际期刊论文发表与学术职业发展",
+      "description": "主讲：Marko M. Škor...。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
+      "tags": [
+        "西安交通大学",
+        "兴庆校区"
+      ],
+      "startsAt": 1796702400,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "兴庆校区外文楼B912...",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": 34.246233,
+      "longitude": 108.983741,
+      "coordinateSystem": "gcj02",
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7045.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7045.htm"
+    },
+    {
+      "id": "op-384f89e9d4ed6367e49cfcc7052feae5cf5b414591aef5f6873aeac81f99bb87",
+      "type": "lecture",
+      "title": "影响自我与他人： 数字媒体研究议程的演进",
+      "description": "主讲：Marko M. Škor...。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
+      "tags": [
+        "西安交通大学",
+        "兴庆校区"
+      ],
+      "startsAt": 1796788800,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "外文楼B912会议室",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": 34.242425,
+      "longitude": 108.644175,
+      "coordinateSystem": "gcj02",
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7046.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7046.htm"
+    },
+    {
+      "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
+      "type": "online",
+      "title": "钱学森学院与音乐教育中心联合举办 “寒冬战疫 钱音暖心”线上音乐会",
+      "description": "2021年12月，疫情让西安的这个冬天变得不平凡。然而，封城隔离了病毒，却隔离不了温暖。12月31日， 值新的一年即将来临之际，钱学森学院和音乐教育中心采取崭新的方式，联合举办了一场以“寒冬战疫 钱音暖心”为主题的线上音乐会，为师生们的隔离生活带来温暖与亮色。音乐会以腾讯会议的形式开展，并与听众进行在线互动。钱学森学院常务副院长杨森、副院长王娟、钱学森书院院务主任田博、钱学森班项目主任罗先觉、专业模块主任张爱民、段玉岗、陈雪江、刘文凤，以及音乐教育中心党支部书记曹耿献、主任方小迪、相关任课教师、钱学森班同学等出席线上音乐会。曹耿献对本次音乐会进行指导，钱学森班2021级的同学主演，同时特别邀请了“艺术与科学的交汇”课程教师管晓宏院士、以及梁睿等音乐老师参演。 杨森进行开场致词。他充分肯定了同学们为举办本次音乐会所付出的努力，指出“音乐创作与欣赏”课程是钱学森班的特色课程之一，充分体现了钱学森“集大成 的智慧”教育思想，对于塑造形象思维、促进学科跨界融合具有重要意义。他还鼓励大家遵守防疫政策，坚定抗疫信心，西安必会安然无恙。 音乐会以丰富多彩的形式展现了音乐艺术的魅力。诗歌朗诵《长来长往长安》展现了抗疫工作中无数个平凡的英雄，带给人感动与信心。古筝、竹琴、鼓、吉他、竹笛、小提琴、钢琴、古琴等各色乐器以悠扬优美的旋律，体现了不同的人物情感和山川意境，带来醉人的艺术享受。歌曲演唱充分体现了同学们的演唱功力，展现了美好的青春岁月。 最后，西迁老教授马知恩和钱学森班项目主任罗先觉分别致辞，鼓励同学们在疫情隔离期间克服困难、努力学习，增强交大人的责任感与使命感，向时代和人民交出一份合格的答卷。 艺术欣赏与创作课程历来是钱学森班的特色课程之一，包括音乐、陶艺、书画、建筑设计等多种艺术形式，充分体现了钱学森“大成智慧学”教育思想中“量智与性智”相结合、“逻辑思维与形象思维”相结合的思想精髓。自2007年钱学森班创办起，每年钱学森班音乐课结课后，都会举行音乐汇报演出，本次音乐会是第15场汇报演出，也是西安交通大学《音乐欣赏与创作》第四届线上音乐会。 文字 吴孟晗 图片 音乐教育中心",
+      "organizer": "钱学森学院官方活动",
+      "category": null,
+      "tags": [
+        "西安交通大学",
+        "书院活动"
+      ],
+      "startsAt": 1798689600,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
       "latitude": null,
       "longitude": null,
       "coordinateSystem": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05"
+      "feeType": "unknown",
+      "sourceName": "钱学森学院官方活动",
+      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
+      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
     },
     {
       "id": "op-827b782894c647a5a783c8149f1e09e932dd3a2e1a10e8b38e85bc1de261396d",
@@ -86,56 +309,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=927a172d54cf4310aa4d138154392b2a",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=927a172d54cf4310aa4d138154392b2a"
-    },
-    {
-      "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
-      "type": "lecture",
-      "title": "周惠久论坛——界面工程与纳米电极优化用于碱性（海）水电解",
-      "description": "主讲：孙晓明。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796616000,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "仲英楼材料学院第一...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm"
-    },
-    {
-      "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
-      "type": "online",
-      "title": "钱学森学院与音乐教育中心联合举办 “寒冬战疫 钱音暖心”线上音乐会",
-      "description": "2021年12月，疫情让西安的这个冬天变得不平凡。然而，封城隔离了病毒，却隔离不了温暖。12月31日， 值新的一年即将来临之际，钱学森学院和音乐教育中心采取崭新的方式，联合举办了一场以“寒冬战疫 钱音暖心”为主题的线上音乐会，为师生们的隔离生活带来温暖与亮色。音乐会以腾讯会议的形式开展，并与听众进行在线互动。钱学森学院常务副院长杨森、副院长王娟、钱学森书院院务主任田博、钱学森班项目主任罗先觉、专业模块主任张爱民、段玉岗、陈雪江、刘文凤，以及音乐教育中心党支部书记曹耿献、主任方小迪、相关任课教师、钱学森班同学等出席线上音乐会。曹耿献对本次音乐会进行指导，钱学森班2021级的同学主演，同时特别邀请了“艺术与科学的交汇”课程教师管晓宏院士、以及梁睿等音乐老师参演。 杨森进行开场致词。他充分肯定了同学们为举办本次音乐会所付出的努力，指出“音乐创作与欣赏”课程是钱学森班的特色课程之一，充分体现了钱学森“集大成 的智慧”教育思想，对于塑造形象思维、促进学科跨界融合具有重要意义。他还鼓励大家遵守防疫政策，坚定抗疫信心，西安必会安然无恙。 音乐会以丰富多彩的形式展现了音乐艺术的魅力。诗歌朗诵《长来长往长安》展现了抗疫工作中无数个平凡的英雄，带给人感动与信心。古筝、竹琴、鼓、吉他、竹笛、小提琴、钢琴、古琴等各色乐器以悠扬优美的旋律，体现了不同的人物情感和山川意境，带来醉人的艺术享受。歌曲演唱充分体现了同学们的演唱功力，展现了美好的青春岁月。 最后，西迁老教授马知恩和钱学森班项目主任罗先觉分别致辞，鼓励同学们在疫情隔离期间克服困难、努力学习，增强交大人的责任感与使命感，向时代和人民交出一份合格的答卷。 艺术欣赏与创作课程历来是钱学森班的特色课程之一，包括音乐、陶艺、书画、建筑设计等多种艺术形式，充分体现了钱学森“大成智慧学”教育思想中“量智与性智”相结合、“逻辑思维与形象思维”相结合的思想精髓。自2007年钱学森班创办起，每年钱学森班音乐课结课后，都会举行音乐汇报演出，本次音乐会是第15场汇报演出，也是西安交通大学《音乐欣赏与创作》第四届线上音乐会。 文字 吴孟晗 图片 音乐教育中心",
-      "organizer": "钱学森学院官方活动",
-      "category": null,
-      "tags": [
-        "西安交通大学",
-        "书院活动"
-      ],
-      "startsAt": 1798689600,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "钱学森学院官方活动",
-      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
-      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
     }
   ],
   "center": {
