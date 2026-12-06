@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T13:37:38.995Z",
-  "checkedAt": "2026-12-05T13:37:38.995Z",
-  "lastSuccessfulAt": "2026-12-05T13:37:38.995Z",
+  "generatedAt": "2026-12-06T00:58:21.386Z",
+  "checkedAt": "2026-12-06T00:58:21.386Z",
+  "lastSuccessfulAt": "2026-12-06T00:58:21.386Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 5 条最近快照",
   "sourceCount": 24,
-  "sourceFailures": 4,
+  "sourceFailures": 5,
   "sourceHealth": [
     {
       "name": "西安交通大学学术资源平台",
@@ -60,8 +60,9 @@
     },
     {
       "name": "中国西电集团加入我们",
-      "status": "ok",
-      "items": 33
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR）。"
     },
     {
       "name": "陕汽控股人才招聘",
@@ -132,33 +133,8 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 0,
+  "geocodeRemaining": 3,
   "items": [
-    {
-      "id": "op-dfcfbf67d378c45845234224315b558259d8f27e035c53999935b16cc611b565",
-      "type": "lecture",
-      "title": "公共政策与管理学院“公共政策与发展”名家讲坛——以国际合作提升全球森林保护成效",
-      "description": "主讲：陈帅。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796443200,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "兴庆校区文管大楼67...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm"
-    },
     {
       "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
       "type": "lecture",
@@ -258,6 +234,31 @@
       "sourceName": "钱学森学院官方活动",
       "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
+    },
+    {
+      "id": "op-dfcfbf67d378c45845234224315b558259d8f27e035c53999935b16cc611b565",
+      "type": "lecture",
+      "title": "公共政策与管理学院“公共政策与发展”名家讲坛——以国际合作提升全球森林保护成效",
+      "description": "主讲：陈帅。校区：兴庆校区。",
+      "organizer": "西安交通大学",
+      "category": "学术讲座",
+      "tags": [
+        "西安交通大学",
+        "兴庆校区"
+      ],
+      "startsAt": 1796443200,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "兴庆校区文管大楼67...",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "feeType": "unknown",
+      "sourceName": "西安交通大学学术资源平台",
+      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm",
+      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm"
     }
   ],
   "center": {
