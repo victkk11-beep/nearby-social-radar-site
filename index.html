@@ -7,13 +7,14 @@
     <meta name="description" content="浏览西安交通大学和西安本地的讲座、比赛、展览与志愿活动。" />
     <script>try{if(localStorage.getItem("nearby-social-radar:theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
     <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="stylesheet" href="styles.css?v=20261015-theme" />
+    <link rel="stylesheet" href="styles.css?v=20261203-discovery" />
     <title>附近机会雷达 · 公开活动</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳转到主要内容</a>
     <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <symbol id="icon-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="m12 12 5-5M12 3v2"/></symbol>
+      <symbol id="icon-brand" viewBox="0 0 24 24"><path d="M2 4 12 21 22 4M6 4l6 10L18 4"/></symbol>
       <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
       <symbol id="icon-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
       <symbol id="icon-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6ZM9 3v15M15 6v15"/></symbol>
@@ -26,13 +27,12 @@
       <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></symbol>
     </svg>
     <aside class="sidebar" aria-label="站点导航">
-      <a class="brand" href="./"><span class="brand-mark"><svg><use href="#icon-radar"/></svg></span><span>附近机会雷达<small>NEARBY SOCIAL RADAR</small></span></a>
+      <a class="brand" href="./"><span class="brand-mark"><svg aria-hidden="true"><use href="#icon-brand"/></svg></span><span>附近机会雷达<small>NEARBY SOCIAL RADAR</small></span></a>
       <nav><a class="nav-active" href="./" aria-current="page"><svg><use href="#icon-radar"/></svg>发现机会</a></nav>
-      <p class="sidebar-foot">公开活动目录<br />来源与更新时间可追溯</p>
     </aside>
     <div class="app-shell">
       <header class="site-header">
-        <a class="mobile-brand" href="./"><svg><use href="#icon-radar"/></svg>附近机会雷达</a>
+        <a class="mobile-brand" href="./"><svg aria-hidden="true"><use href="#icon-brand"/></svg>附近机会雷达</a>
         <label class="header-search"><svg><use href="#icon-search"/></svg><span class="sr-only">搜索活动、地点或关键词</span><input id="global-search" type="search" placeholder="搜索活动、地点或关键词" autocomplete="off" /></label>
         <span class="header-location"><svg><use href="#icon-pin"/></svg>西安交通大学 · 兴庆校区</span>
         <span class="public-badge">公开活动</span>
@@ -40,7 +40,7 @@
       </header>
       <main id="main-content">
         <section class="hero" aria-label="发现附近的活动">
-          <div class="hero-copy"><h1>看看附近，<span>有什么活动。</span></h1><p>讲座、比赛、展览与志愿活动，按时间、类型和地点查找。</p></div>
+          <div class="hero-copy"><h1>看看附近，<span>有什么活动。</span></h1><button id="motion-toggle" class="motion-toggle" type="button" aria-pressed="false">暂停图片滚动</button></div>
           <div class="story-marquee" aria-hidden="true">
             <div class="story-column"><div class="story-track"><div class="story-set"><span class="story-tile gate"></span><span class="story-tile sculpture"></span><span class="story-tile gate"></span><span class="story-tile sculpture"></span></div><div class="story-set"><span class="story-tile gate"></span><span class="story-tile sculpture"></span><span class="story-tile gate"></span><span class="story-tile sculpture"></span></div></div></div>
             <div class="story-column"><div class="story-track"><div class="story-set"><span class="story-tile autumn"></span><span class="story-tile innovation-harbor"></span><span class="story-tile autumn"></span><span class="story-tile innovation-harbor"></span></div><div class="story-set"><span class="story-tile autumn"></span><span class="story-tile innovation-harbor"></span><span class="story-tile autumn"></span><span class="story-tile innovation-harbor"></span></div></div></div>
@@ -65,13 +65,13 @@
           <section id="list" class="activity-grid" aria-label="机会列表"></section>
           <aside id="map-panel" class="map-panel"><div class="map-panel-heading"><div><h3>附近的活动</h3><p id="map-status">正在读取活动位置</p></div><a id="map-open" href="https://uri.amap.com/" target="_blank" rel="noreferrer">在高德打开 ↗</a></div><div id="public-map" class="public-map" role="region" aria-label="西安公开活动地图"></div><div id="map-fallback" class="map-fallback" hidden><p id="map-fallback-text">地图暂时没有可显示的活动。</p></div><p class="map-attribution">地图由高德提供 · 参考位置不代表具体楼宇</p></aside>
         </div>
-        <section id="empty" class="empty" hidden><h2>没有找到符合条件的活动</h2><p>试试调整时间、类型或距离。</p></section>
+        <section id="empty" class="empty" hidden><h2>没有找到符合条件的活动</h2></section>
         <section class="sync-line" aria-label="数据更新时间"><span>最近同步：<time id="sync-time">正在读取</time></span><span id="sync-status">活动数据</span><span id="sync-check"></span><span id="source-health"></span><button id="refresh-data" type="button"><svg><use href="#icon-refresh"/></svg>重新加载</button></section>
       </main>
       <footer>活动信息来自公开来源。时间、地点与报名要求请以原文为准。</footer>
     </div>
     <nav class="mobile-nav" aria-label="手机主导航"><a href="./" aria-current="page"><svg><use href="#icon-radar"/></svg>发现</a></nav>
     <script src="map-config.js" defer></script>
-    <script src="app.js?v=20261016-offline" defer></script>
+    <script src="app.js?v=20261203-discovery" defer></script>
   </body>
 </html>

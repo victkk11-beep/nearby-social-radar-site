@@ -15,7 +15,9 @@ a { color: inherit; text-decoration: none; }
 .sidebar { position: fixed; z-index: 20; inset: 0 auto 0 0; display: flex; width: 15rem; flex-direction: column; border-right: 1px solid var(--line); background: var(--sidebar); padding: 2rem 1.25rem; }
 .brand { display: flex; align-items: center; gap: .75rem; margin: 0 .5rem 3rem; font-size: .9rem; font-weight: 650; letter-spacing: -.02em; }
 .brand small { display: block; margin-top: .25rem; color: var(--muted); font-size: .7rem; font-weight: 400; letter-spacing: .12em; }
-.brand-mark { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--gold); }
+.brand-mark { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; color: var(--text); }
+.brand-mark svg, .mobile-brand svg { stroke-width: 1.3; stroke-linecap: square; stroke-linejoin: miter; }
+.mobile-brand.mobile-brand svg { color: var(--text); }
 .sidebar nav a { display: flex; min-height: 3rem; align-items: center; gap: .75rem; border-radius: 12px; padding: 0 1rem; font-size: .9rem; }
 .sidebar nav .nav-active { background: var(--blue-light); font-weight: 650; }
 .sidebar-foot { margin: auto 0 0 .5rem; color: var(--muted); font-size: .75rem; line-height: 1.8; }
@@ -117,3 +119,20 @@ footer { padding: 0 1.25rem 2rem; color: var(--muted); text-align: center; font-
   .filter-row { max-height: min(70vh, 34rem); overflow-y: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.story-track, .activity-card { animation: none; transition: none; }.activity-card:hover { transform: none; } }
+
+.motion-toggle { min-height: 44px; margin-top: 1.25rem; padding: .5rem .8rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); }
+.story-marquee.paused .story-track { animation-play-state: paused; }
+.filter-row .filter-search:focus-within { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 767px) {
+  .filter-row { position: static; margin-top: .6rem; max-height: none; overflow: visible; box-shadow: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-marquee .story-column:nth-child(n) .story-track { animation: none; transform: none; }
+  .activity-cover { transition: none; }
+  .activity-card:hover .activity-cover { transform: none; }
+  .motion-toggle { display: none; }
+}
+@media (forced-colors: active) {
+  .view-tabs button { border: 2px solid transparent; }
+  .view-tabs button[aria-pressed="true"] { border-color: Highlight; color: Highlight; }
+}
