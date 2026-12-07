@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T05:05:49.902Z",
-  "checkedAt": "2026-12-06T05:05:49.902Z",
-  "lastSuccessfulAt": "2026-12-06T05:05:49.902Z",
+  "generatedAt": "2026-12-07T15:57:09.607Z",
+  "checkedAt": "2026-12-07T15:57:09.607Z",
+  "lastSuccessfulAt": "2026-12-07T15:57:09.607Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 8 条最近快照",
-  "sourceCount": 31,
-  "sourceFailures": 6,
+  "statusMessage": "部分来源采集失败，显示 4 条最近快照",
+  "sourceCount": 25,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 11
+      "items": 13
     },
     {
       "id": "public-xjtu-energy-career",
@@ -140,7 +140,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 127
+      "items": 126
     },
     {
       "id": "public-xian-sports",
@@ -200,89 +200,8 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 4,
+  "geocodeRemaining": 1,
   "items": [
-    {
-      "id": "op-b27f90c7077e4784a7a6d6b74a71cabd1902628656fc664aecfd27823c8cc15a",
-      "type": "recruitment",
-      "title": "第29届全国卫生健康人才招聘会",
-      "description": "组团招聘。时间：2026-12-03 14:00:00 至 2026-12-03 17:00:00。地点或参与方式：西安交通大学-雁塔校区505体育馆。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "组团招聘",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796277600,
-      "endsAt": 1796288400,
-      "registrationDeadline": null,
-      "venueName": "西安交通大学-雁塔校区505体育馆",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": "0936f3a7edbf5f23606ff5b5f0808bdc9dde0ed21393c98c2397b45bb14991a8",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=26e3a50da52342688b3f673c31ea6c05"
-    },
-    {
-      "id": "op-827b782894c647a5a783c8149f1e09e932dd3a2e1a10e8b38e85bc1de261396d",
-      "type": "recruitment",
-      "title": "江西省2026年下半年产业链组团引才活动（100家）",
-      "description": "组团招聘。时间：2026-12-04 14:30:00 至 2026-12-04 17:00:00。地点或参与方式：创新港20号楼(泓德楼)2楼校园招聘大厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "组团招聘",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1796365800,
-      "endsAt": 1796374800,
-      "registrationDeadline": null,
-      "venueName": "创新港20号楼(泓德楼)2楼校园招聘大厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": "287e0ecf8fdac1c4e98d37f7201a859ab6deeb83a7b65087f5ae6b156bf65789",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=d08e503beba14be48752f9a1308c37b1",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/bilateralchosefairGroup/show?bilateralchosefairGroupId=d08e503beba14be48752f9a1308c37b1"
-    },
-    {
-      "id": "op-05d4671124614b3d84b61c53e565b4d2a0b872ddb82858d6f5c58be2f117290b",
-      "type": "recruitment",
-      "title": "晓禾科技27届秋招",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-04 15:00:00 至 2026-12-04 15:45:00。地点或参与方式：校外空中宣讲会（277-968-778）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1796367600,
-      "endsAt": 1796370300,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=927a172d54cf4310aa4d138154392b2a",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=927a172d54cf4310aa4d138154392b2a"
-    },
     {
       "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
       "type": "lecture",
@@ -300,14 +219,68 @@
       "venueName": "仲英楼材料学院第一...",
       "city": "西安",
       "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
+      "latitude": 33.976849,
+      "longitude": 109.233478,
+      "coordinateSystem": "gcj02",
       "locationKey": "535536cd9afb151700a9c378792e5bf0dae888b547440b38bef2923255a7d6c4",
       "feeType": "unknown",
       "sourceName": "西安交通大学学术资源平台",
       "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
       "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm"
+    },
+    {
+      "id": "op-c6941813baa88f1e9074577cb6f0980d378c11e71a851c15fbf1fb8a43179b22",
+      "type": "recruitment",
+      "title": "东昇聚变（上海）技术有限公司2027年校园招聘",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-10 14:00:00 至 2026-12-10 15:00:00。地点或参与方式：校外空中宣讲会（#腾讯会议：628-583-917）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1796882400,
+      "endsAt": 1796886000,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ef710b86521a43c2bc36a1357bc9ffbf",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ef710b86521a43c2bc36a1357bc9ffbf"
+    },
+    {
+      "id": "op-9cde1f4a95aed77df9c76fa8b9e80305d5ecdcc5a7c14fefb3de0b29f6071b03",
+      "type": "recruitment",
+      "title": "晓禾科技27届秋招",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-11 15:00:00 至 2026-12-11 15:45:00。地点或参与方式：校外空中宣讲会（867-222-969）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1796972400,
+      "endsAt": 1796975100,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d7080a9dfd034247883cbfd5b5d53713",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d7080a9dfd034247883cbfd5b5d53713"
     },
     {
       "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
@@ -334,81 +307,6 @@
       "sourceName": "钱学森学院官方活动",
       "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
-    },
-    {
-      "id": "op-d1dad1164e4a94af7539cea4b267a0a8eadc7060e0ef22f24bd7ad22e777a53e",
-      "type": "lecture",
-      "title": "学术生存与发展：国际期刊论文发表与学术职业发展",
-      "description": "主讲：Marko M. Škor...。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796702400,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "兴庆校区外文楼B912...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7045.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7045.htm"
-    },
-    {
-      "id": "op-384f89e9d4ed6367e49cfcc7052feae5cf5b414591aef5f6873aeac81f99bb87",
-      "type": "lecture",
-      "title": "影响自我与他人： 数字媒体研究议程的演进",
-      "description": "主讲：Marko M. Škor...。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796788800,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "外文楼B912会议室",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7046.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7046.htm"
-    },
-    {
-      "id": "op-dfcfbf67d378c45845234224315b558259d8f27e035c53999935b16cc611b565",
-      "type": "lecture",
-      "title": "公共政策与管理学院“公共政策与发展”名家讲坛——以国际合作提升全球森林保护成效",
-      "description": "主讲：陈帅。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796443200,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "兴庆校区文管大楼67...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7047.htm"
     }
   ],
   "center": {
