@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T15:47:45.197Z",
-  "checkedAt": "2026-12-08T15:47:45.197Z",
+  "generatedAt": "2026-12-09T18:13:54.519Z",
+  "checkedAt": "2026-12-09T18:13:54.519Z",
   "lastSuccessfulAt": "2026-12-08T15:47:45.197Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 6 条最近快照",
-  "sourceCount": 27,
-  "sourceFailures": 2,
+  "sourceCount": 0,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -200,7 +200,7 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 1,
+  "geocodeRemaining": 0,
   "items": [
     {
       "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
