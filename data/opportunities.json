@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T18:13:54.519Z",
-  "checkedAt": "2026-12-09T18:13:54.519Z",
+  "generatedAt": "2026-12-10T20:00:00.206Z",
+  "checkedAt": "2026-12-10T20:00:00.206Z",
   "lastSuccessfulAt": "2026-12-08T15:47:45.197Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 6 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 5 条最近快照",
   "sourceCount": 0,
   "sourceFailures": 0,
   "sourceHealth": [
@@ -202,32 +202,6 @@
   ],
   "geocodeRemaining": 0,
   "items": [
-    {
-      "id": "op-07ad43199143c02fb5792021c6e2c8507f12f73dca1da1d2986a2e5004535036",
-      "type": "lecture",
-      "title": "周惠久论坛——界面工程与纳米电极优化用于碱性（海）水电解",
-      "description": "主讲：孙晓明。校区：兴庆校区。",
-      "organizer": "西安交通大学",
-      "category": "学术讲座",
-      "tags": [
-        "西安交通大学",
-        "兴庆校区"
-      ],
-      "startsAt": 1796616000,
-      "endsAt": null,
-      "registrationDeadline": null,
-      "venueName": "仲英楼材料学院第一...",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 33.976849,
-      "longitude": 109.233478,
-      "coordinateSystem": "gcj02",
-      "locationKey": "535536cd9afb151700a9c378792e5bf0dae888b547440b38bef2923255a7d6c4",
-      "feeType": "unknown",
-      "sourceName": "西安交通大学学术资源平台",
-      "sourceUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm",
-      "registrationUrl": "https://meeting.xjtu.edu.cn/lecturenotice/7044.htm"
-    },
     {
       "id": "op-c6941813baa88f1e9074577cb6f0980d378c11e71a851c15fbf1fb8a43179b22",
       "type": "recruitment",
