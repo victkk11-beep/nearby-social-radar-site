@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T19:58:35.750Z",
-  "checkedAt": "2026-12-12T19:58:35.750Z",
+  "generatedAt": "2026-12-13T19:22:43.361Z",
+  "checkedAt": "2026-12-13T19:22:43.361Z",
   "lastSuccessfulAt": "2026-12-08T15:47:45.197Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 5 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 4 条最近快照",
   "sourceCount": 0,
   "sourceFailures": 0,
   "sourceHealth": [
@@ -202,33 +202,6 @@
   ],
   "geocodeRemaining": 0,
   "items": [
-    {
-      "id": "op-c6941813baa88f1e9074577cb6f0980d378c11e71a851c15fbf1fb8a43179b22",
-      "type": "recruitment",
-      "title": "东昇聚变（上海）技术有限公司2027年校园招聘",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-10 14:00:00 至 2026-12-10 15:00:00。地点或参与方式：校外空中宣讲会（#腾讯会议：628-583-917）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1796882400,
-      "endsAt": 1796886000,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ef710b86521a43c2bc36a1357bc9ffbf",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ef710b86521a43c2bc36a1357bc9ffbf"
-    },
     {
       "id": "op-9cde1f4a95aed77df9c76fa8b9e80305d5ecdcc5a7c14fefb3de0b29f6071b03",
       "type": "recruitment",
