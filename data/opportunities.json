@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T19:22:43.361Z",
-  "checkedAt": "2026-12-13T19:22:43.361Z",
+  "generatedAt": "2026-12-14T21:24:24.097Z",
+  "checkedAt": "2026-12-14T21:24:24.097Z",
   "lastSuccessfulAt": "2026-12-08T15:47:45.197Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 4 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 3 条最近快照",
   "sourceCount": 0,
   "sourceFailures": 0,
   "sourceHealth": [
@@ -202,33 +202,6 @@
   ],
   "geocodeRemaining": 0,
   "items": [
-    {
-      "id": "op-9cde1f4a95aed77df9c76fa8b9e80305d5ecdcc5a7c14fefb3de0b29f6071b03",
-      "type": "recruitment",
-      "title": "晓禾科技27届秋招",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-11 15:00:00 至 2026-12-11 15:45:00。地点或参与方式：校外空中宣讲会（867-222-969）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1796972400,
-      "endsAt": 1796975100,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d7080a9dfd034247883cbfd5b5d53713",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d7080a9dfd034247883cbfd5b5d53713"
-    },
     {
       "id": "op-47657c1323645f9ac0363ffb118caa34cc2e16a79bfb9e41ee34b21bc692d71e",
       "type": "recruitment",
