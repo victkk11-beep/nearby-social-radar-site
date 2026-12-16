@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T21:24:24.097Z",
-  "checkedAt": "2026-12-14T21:24:24.097Z",
+  "generatedAt": "2026-12-16T00:38:42.231Z",
+  "checkedAt": "2026-12-16T00:38:42.231Z",
   "lastSuccessfulAt": "2026-12-08T15:47:45.197Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 3 条最近快照",
