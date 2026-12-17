@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T15:34:02.783Z",
-  "checkedAt": "2026-12-16T15:34:02.783Z",
-  "lastSuccessfulAt": "2026-12-16T15:34:02.783Z",
+  "generatedAt": "2026-12-17T11:10:46.486Z",
+  "checkedAt": "2026-12-17T11:10:46.486Z",
+  "lastSuccessfulAt": "2026-12-17T11:10:46.486Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 9 条最近快照",
-  "sourceCount": 31,
-  "sourceFailures": 5,
+  "statusMessage": "部分来源采集失败，显示 12 条最近快照",
+  "sourceCount": 26,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 24
+      "items": 26
     },
     {
       "id": "public-xjtu-energy-career",
@@ -138,7 +138,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 128
+      "items": 129
     },
     {
       "id": "public-xian-sports",
@@ -189,7 +189,7 @@
       "id": "public-xian-science",
       "name": "西安科普网活动",
       "status": "ok",
-      "items": 184
+      "items": 183
     },
     {
       "id": "public-xian-hightech-youth",
@@ -283,6 +283,33 @@
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=bef7e06cf2f24783b902ba7211cb447d"
     },
     {
+      "id": "op-a404b453ed0f95716bbb3be8c455ae0363bd7d71d139b4fbf7673a34f355a993",
+      "type": "recruitment",
+      "title": "少年志教育2027届校招空宣 - 研后专场",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-22 15:00:00 至 2026-12-22 15:40:00。地点或参与方式：校外空中宣讲会（https://meeting.tencent.com/dm/7zCEKNrLilfe）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1797922800,
+      "endsAt": 1797925200,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=0b20c06b063e4f98800fd692c69ba448",
+      "registrationUrl": "https://meeting.tencent.com/dm/7zCEKNrLilfe"
+    },
+    {
       "id": "op-6c3676252fc790df1b15f3ffae018af2a8fc5bf2b1a975fd533d8e38c2e51366",
       "type": "recruitment",
       "title": "学而思2027年校园招聘研后专场-西安交通大学站",
@@ -335,6 +362,33 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=40b0b5e8e2584a8f8cdd8c55a4f437f8",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=40b0b5e8e2584a8f8cdd8c55a4f437f8"
+    },
+    {
+      "id": "op-fff5bb4cb568874396e8fd87b14f7a1022d45b0d3e63512c494f92e9fce4a3b8",
+      "type": "recruitment",
+      "title": "康龙化成（北京）新药技术股份有限公司2027年校园招聘",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-23 17:00:00 至 2026-12-23 19:00:00。地点或参与方式：校外空中宣讲会（https://meeting.tencent.com/dm/eCXf56tSBUtI）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1798016400,
+      "endsAt": 1798023600,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ad8b86d2c27a4b48b592c107bbcf7bc0",
+      "registrationUrl": "https://meeting.tencent.com/dm/eCXf56tSBUtI"
     },
     {
       "id": "op-47657c1323645f9ac0363ffb118caa34cc2e16a79bfb9e41ee34b21bc692d71e",
@@ -440,6 +494,31 @@
       "sourceName": "西安交通大学本科生院通知",
       "sourceUrl": "http://dean.xjtu.edu.cn/info/1172/10715.htm",
       "registrationUrl": "http://dean.xjtu.edu.cn/info/1172/10715.htm"
+    },
+    {
+      "id": "op-8d9d483c8562977d88ec3dbd4db178776670d7f7bb18796d53b981d53732cf74",
+      "type": "competition",
+      "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "description": "关于举办西安交通大学第38届 “腾飞杯”创新创业大赛 暨2027年“挑战杯”国赛选拔的通知 各书院、学院（部、中心）： 为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下： 一、参赛对象 2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。 二、工作机构 学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。 三、竞赛内容及要求 竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道。 科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道包含院赛、校赛两阶段，企业专项赛只设校赛。 申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。 参赛项目须为参赛团队自主研发的真实原创项目，不得侵犯他人知识产权，不得冒用、盗用他人项目参赛；不得在无实质性创新与核心进展的前提下，复用往届参赛项目重复参赛。 若经查实存在剽窃盗用、提供虚假材料或违反相关法律法规等违规情形，将立即取消其参赛资格及相关权益，由此产生的全部责任与后果由参赛团队自行承担。 01 科创实践赛道 1.创新组 （1）各种类型的发明创造，包括硬件制作和软件编写。 （2）必须是以学生为主的构思发明，运用现代化科技，制作精细，作品应用价值大。 （3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。 2.创业组 （1）参赛创业计划作品应针对一项发明创造、技术专利或服务创新。作品应来源于参赛团队成员主导或参与的发明创造、专利技术或课外制作。 （2）参赛团队应在广泛进行市场调研、认真进行企业分析的基础上，完成一份把产品或服务推向市场的完整、具体、有实施可能的创业计划。 （3）参赛作品设八个组别：先进制造、新一代信息技术、生物医药与健康科技、新能源新材料、现代农业与食品科技、新消费与文化创意、现代服务与社会治理、国际交流合作。 02 自然科学类学术论文赛道 （1）自然科学类学术论文作者仅限本科学生。 （2）论文观点新颖，逻辑严密，具有现实指导意义。 （3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。 03 哲学社会科学类社会调查报告赛道 （1）作品应结合社会实际，体现社会热点，把报告论文写在祖国大地上。 （2）哲学社会科学类参赛作品中可包含被采用了的为党政部门、企事业单位所做的各类发展规划、改革方案和咨询报告。此类作品请同时附上原件及采用单位使用证明的复印件和有关鉴定材料。 （3）哲学社会科学类支持围绕经济、政治、文化、社会、生态文明建设等5个组别形成社会调查报告。 （4）哲学社会科学类社会调查报告每份参赛作品需在15000字以内。 四、申报要求 1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含项目介绍PPT、作品文本、附件支撑材料，模板详见附件1、附件2、附件3。毕业设计（论文）、学位论文等均不在申报范围之列。",
+      "organizer": "交大青年之声",
+      "category": null,
+      "tags": [
+        "西安交通大学"
+      ],
+      "startsAt": 1811822400,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "unknown",
+      "sourceName": "交大青年之声",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "registrationUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820"
     }
   ],
   "center": {
