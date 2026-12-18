@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T11:10:46.486Z",
-  "checkedAt": "2026-12-17T11:10:46.486Z",
-  "lastSuccessfulAt": "2026-12-17T11:10:46.486Z",
+  "generatedAt": "2026-12-18T10:43:30.245Z",
+  "checkedAt": "2026-12-18T10:43:30.245Z",
+  "lastSuccessfulAt": "2026-12-18T10:43:30.245Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 12 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 16 条最近快照",
   "sourceCount": 26,
-  "sourceFailures": 0,
+  "sourceFailures": 1,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 26
+      "items": 40
     },
     {
       "id": "public-xjtu-energy-career",
@@ -77,8 +77,9 @@
     {
       "id": "public-sxqc-career",
       "name": "陕汽控股人才招聘",
-      "status": "ok",
-      "items": 37
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ETIMEDOUT）。"
     },
     {
       "id": "public-xjtu-youth",
@@ -138,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 129
+      "items": 128
     },
     {
       "id": "public-xian-sports",
@@ -199,7 +200,7 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 1,
+  "geocodeRemaining": 3,
   "items": [
     {
       "id": "op-d0dd75c657b2048baba69c35306aa358c7f57f4cf0401d53e498dc9f4308dc98",
@@ -256,6 +257,33 @@
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=7af658dcae784e69a46b804d81f913e2"
     },
     {
+      "id": "op-ff0ea16905a099dc9bebb705b996f185b71ebd0234f9abea8702b8847c1993b8",
+      "type": "recruitment",
+      "title": "香港科技大学理学院环球海洋资源管理理学硕士项目招生宣讲会线上专场",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-19 18:00:00 至 2026-12-28 19:00:00。地点或参与方式：校外空中宣讲会（https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1797674400,
+      "endsAt": 1798455600,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
+      "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
+    },
+    {
       "id": "op-e06ccce7aad0d7fb43db041a77c96ae3332ca1fd9f46a80656e03f68a21af0c8",
       "type": "recruitment",
       "title": "延安东辰高级中学有限公司竞赛教练招聘",
@@ -281,6 +309,60 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=bef7e06cf2f24783b902ba7211cb447d",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=bef7e06cf2f24783b902ba7211cb447d"
+    },
+    {
+      "id": "op-675531a4c38e0e5071d120217ecfdc3e48f72c1706059c2de03130c595087f7e",
+      "type": "recruitment",
+      "title": "中航光电科技股份有限公司2027年校园招聘",
+      "description": "校内招聘会。时间：2026-12-21 14:10:00 至 2026-12-21 16:00:00。地点或参与方式：就创中心204报告厅。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "校内招聘会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1797833400,
+      "endsAt": 1797840000,
+      "registrationDeadline": null,
+      "venueName": "就创中心204报告厅",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "1322e3ee54bf480114a697deda152ba6ae75ef87cf5a9186b9159279a8f489d7",
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=c16996e2ef734888a12fae896845c4b3",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=c16996e2ef734888a12fae896845c4b3"
+    },
+    {
+      "id": "op-efccef52f8e0732794d9d8e17852c1643e3773fb78eb639993cbd2ccbd86d655",
+      "type": "recruitment",
+      "title": "四川省宜宾普什集团有限公司2027年校园招聘",
+      "description": "校内招聘会。时间：2026-12-21 14:10:00 至 2026-12-21 16:00:00。地点或参与方式：敏行楼1-3052。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "校内招聘会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1797833400,
+      "endsAt": 1797840000,
+      "registrationDeadline": null,
+      "venueName": "敏行楼1-3052",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=a6ec5e1955f64812aab0ea3505c29d1b",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=a6ec5e1955f64812aab0ea3505c29d1b"
     },
     {
       "id": "op-a404b453ed0f95716bbb3be8c455ae0363bd7d71d139b4fbf7673a34f355a993",
@@ -335,6 +417,33 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9c56e9b7301f4906bb55ae7997d78e3e",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9c56e9b7301f4906bb55ae7997d78e3e"
+    },
+    {
+      "id": "op-1daa76742e40c49f4ee5133ae79ac15733d0ac10618374bfc1333d0c842154d9",
+      "type": "recruitment",
+      "title": "深圳新东方培训学校2027年校园招聘",
+      "description": "空中宣讲会（其他平台）。时间：2026-12-22 18:30:00 至 2026-12-22 20:30:00。地点或参与方式：校外空中宣讲会（https://mp.weixin.qq.com/s/xVX5KHa063iOaf9CkK4Zvw）。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "空中宣讲会（其他平台）",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1797935400,
+      "endsAt": 1797942600,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=5f10d6443b55461db72502dd6bb28b41",
+      "registrationUrl": "https://mp.weixin.qq.com/s/xVX5KHa063iOaf9CkK4Zvw"
     },
     {
       "id": "op-f1c72dc4fee01c5585693c8a9441534336f672bacac0e81aa81a04b1f8f870ca",
