@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T10:43:30.245Z",
-  "checkedAt": "2026-12-18T10:43:30.245Z",
-  "lastSuccessfulAt": "2026-12-18T10:43:30.245Z",
+  "generatedAt": "2026-12-19T10:15:07.205Z",
+  "checkedAt": "2026-12-19T10:15:07.205Z",
+  "lastSuccessfulAt": "2026-12-19T10:15:07.205Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 16 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 17 条最近快照",
   "sourceCount": 26,
-  "sourceFailures": 1,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 40
+      "items": 41
     },
     {
       "id": "public-xjtu-energy-career",
@@ -170,9 +170,8 @@
     {
       "id": "public-xjtu-library-events",
       "name": "西安交通大学图书馆活动",
-      "status": "failed",
-      "items": 0,
-      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+      "status": "ok",
+      "items": 39
     },
     {
       "id": "public-xjtu-sports-events",
@@ -200,7 +199,7 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 3,
+  "geocodeRemaining": 4,
   "items": [
     {
       "id": "op-d0dd75c657b2048baba69c35306aa358c7f57f4cf0401d53e498dc9f4308dc98",
@@ -552,6 +551,33 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=02f4311f9c6a4a6ea732d29fc1469eeb",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=02f4311f9c6a4a6ea732d29fc1469eeb"
+    },
+    {
+      "id": "op-8ddcff30163b5f2d8cda70974253c39f560c7aca947930b827063086f5d353bd",
+      "type": "recruitment",
+      "title": "中山大学中山眼科中心2027年校园招聘",
+      "description": "校内招聘会。时间：2026-12-25 10:10:00 至 2026-12-25 12:00:00。地点或参与方式：敏行楼1-3052。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "校内招聘会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1798164600,
+      "endsAt": 1798171200,
+      "registrationDeadline": null,
+      "venueName": "敏行楼1-3052",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=8a2ac7c25d51460cb60a92da92fe961f",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=8a2ac7c25d51460cb60a92da92fe961f"
     },
     {
       "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
