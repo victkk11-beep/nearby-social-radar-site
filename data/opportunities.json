@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T10:19:54.127Z",
-  "checkedAt": "2026-12-20T10:19:54.127Z",
-  "lastSuccessfulAt": "2026-12-20T10:19:54.127Z",
+  "generatedAt": "2026-12-21T12:10:52.474Z",
+  "checkedAt": "2026-12-21T12:10:52.474Z",
+  "lastSuccessfulAt": "2026-12-21T12:10:52.474Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 18 条最近快照",
-  "sourceCount": 26,
-  "sourceFailures": 0,
+  "statusMessage": "部分来源采集失败，显示 16 条最近快照",
+  "sourceCount": 27,
+  "sourceFailures": 1,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -139,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 128
+      "items": 130
     },
     {
       "id": "public-xian-sports",
@@ -201,60 +201,6 @@
   ],
   "geocodeRemaining": 1,
   "items": [
-    {
-      "id": "op-d0dd75c657b2048baba69c35306aa358c7f57f4cf0401d53e498dc9f4308dc98",
-      "type": "recruitment",
-      "title": "陕西交通控股集团招聘",
-      "description": "校内招聘会。时间：2026-12-18 14:00:00 至 2026-12-18 16:00:00。地点或参与方式：敏行楼1-3052。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1797573600,
-      "endsAt": 1797580800,
-      "registrationDeadline": null,
-      "venueName": "敏行楼1-3052",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.250812,
-      "longitude": 108.661243,
-      "coordinateSystem": "gcj02",
-      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=72c828823dbe48f6ba9b759cbd3549d2",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=72c828823dbe48f6ba9b759cbd3549d2"
-    },
-    {
-      "id": "op-63f624356250fc78542f2f30bd96a09021affecc5f3df625bae19030d00678f0",
-      "type": "recruitment",
-      "title": "晓禾科技27届秋招",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-18 15:00:00 至 2026-12-18 15:45:00。地点或参与方式：校外空中宣讲会（107-176-130）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1797577200,
-      "endsAt": 1797579900,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=7af658dcae784e69a46b804d81f913e2",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=7af658dcae784e69a46b804d81f913e2"
-    },
     {
       "id": "op-ff0ea16905a099dc9bebb705b996f185b71ebd0234f9abea8702b8847c1993b8",
       "type": "recruitment",
