@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T12:10:52.474Z",
-  "checkedAt": "2026-12-21T12:10:52.474Z",
-  "lastSuccessfulAt": "2026-12-21T12:10:52.474Z",
+  "generatedAt": "2026-12-22T11:56:49.843Z",
+  "checkedAt": "2026-12-22T11:56:49.843Z",
+  "lastSuccessfulAt": "2026-12-22T11:56:49.843Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 16 条最近快照",
-  "sourceCount": 27,
-  "sourceFailures": 1,
+  "sourceCount": 26,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -139,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 130
+      "items": 129
     },
     {
       "id": "public-xian-sports",
