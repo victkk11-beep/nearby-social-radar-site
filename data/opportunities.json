@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T11:44:31.846Z",
-  "checkedAt": "2026-12-23T11:44:31.846Z",
-  "lastSuccessfulAt": "2026-12-23T11:44:31.846Z",
+  "generatedAt": "2026-12-24T11:50:03.673Z",
+  "checkedAt": "2026-12-24T11:50:03.673Z",
+  "lastSuccessfulAt": "2026-12-24T11:50:03.673Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 18 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 15 条最近快照",
   "sourceCount": 26,
   "sourceFailures": 0,
   "sourceHealth": [
@@ -139,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 127
+      "items": 129
     },
     {
       "id": "public-xian-sports",
@@ -227,87 +227,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
       "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
-    {
-      "id": "op-e06ccce7aad0d7fb43db041a77c96ae3332ca1fd9f46a80656e03f68a21af0c8",
-      "type": "recruitment",
-      "title": "延安东辰高级中学有限公司竞赛教练招聘",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-21 09:30:00 至 2026-12-21 11:30:00。地点或参与方式：校外空中宣讲会（447-844-895）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1797816600,
-      "endsAt": 1797823800,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=bef7e06cf2f24783b902ba7211cb447d",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=bef7e06cf2f24783b902ba7211cb447d"
-    },
-    {
-      "id": "op-675531a4c38e0e5071d120217ecfdc3e48f72c1706059c2de03130c595087f7e",
-      "type": "recruitment",
-      "title": "中航光电科技股份有限公司2027年校园招聘",
-      "description": "校内招聘会。时间：2026-12-21 14:10:00 至 2026-12-21 16:00:00。地点或参与方式：就创中心204报告厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1797833400,
-      "endsAt": 1797840000,
-      "registrationDeadline": null,
-      "venueName": "就创中心204报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.242425,
-      "longitude": 108.644175,
-      "coordinateSystem": "gcj02",
-      "locationKey": "1322e3ee54bf480114a697deda152ba6ae75ef87cf5a9186b9159279a8f489d7",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=c16996e2ef734888a12fae896845c4b3",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=c16996e2ef734888a12fae896845c4b3"
-    },
-    {
-      "id": "op-efccef52f8e0732794d9d8e17852c1643e3773fb78eb639993cbd2ccbd86d655",
-      "type": "recruitment",
-      "title": "四川省宜宾普什集团有限公司2027年校园招聘",
-      "description": "校内招聘会。时间：2026-12-21 14:10:00 至 2026-12-21 16:00:00。地点或参与方式：敏行楼1-3052。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1797833400,
-      "endsAt": 1797840000,
-      "registrationDeadline": null,
-      "venueName": "敏行楼1-3052",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.250812,
-      "longitude": 108.661243,
-      "coordinateSystem": "gcj02",
-      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=a6ec5e1955f64812aab0ea3505c29d1b",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=a6ec5e1955f64812aab0ea3505c29d1b"
     },
     {
       "id": "op-a404b453ed0f95716bbb3be8c455ae0363bd7d71d139b4fbf7673a34f355a993",
