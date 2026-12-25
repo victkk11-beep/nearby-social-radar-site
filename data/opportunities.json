@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T11:50:03.673Z",
-  "checkedAt": "2026-12-24T11:50:03.673Z",
-  "lastSuccessfulAt": "2026-12-24T11:50:03.673Z",
+  "generatedAt": "2026-12-25T11:43:48.985Z",
+  "checkedAt": "2026-12-25T11:43:48.985Z",
+  "lastSuccessfulAt": "2026-12-25T11:43:48.985Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 15 条最近快照",
-  "sourceCount": 26,
-  "sourceFailures": 0,
+  "statusMessage": "部分来源采集失败，显示 13 条最近快照",
+  "sourceCount": 30,
+  "sourceFailures": 4,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -227,60 +227,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
       "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
-    {
-      "id": "op-a404b453ed0f95716bbb3be8c455ae0363bd7d71d139b4fbf7673a34f355a993",
-      "type": "recruitment",
-      "title": "少年志教育2027届校招空宣 - 研后专场",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-22 15:00:00 至 2026-12-22 15:40:00。地点或参与方式：校外空中宣讲会（https://meeting.tencent.com/dm/7zCEKNrLilfe）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1797922800,
-      "endsAt": 1797925200,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=0b20c06b063e4f98800fd692c69ba448",
-      "registrationUrl": "https://meeting.tencent.com/dm/7zCEKNrLilfe"
-    },
-    {
-      "id": "op-6c3676252fc790df1b15f3ffae018af2a8fc5bf2b1a975fd533d8e38c2e51366",
-      "type": "recruitment",
-      "title": "学而思2027年校园招聘研后专场-西安交通大学站",
-      "description": "校内招聘会。时间：2026-12-22 16:10:00 至 2026-12-22 18:00:00。地点或参与方式：就创中心204报告厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1797927000,
-      "endsAt": 1797933600,
-      "registrationDeadline": null,
-      "venueName": "就创中心204报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.242425,
-      "longitude": 108.644175,
-      "coordinateSystem": "gcj02",
-      "locationKey": "1322e3ee54bf480114a697deda152ba6ae75ef87cf5a9186b9159279a8f489d7",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9c56e9b7301f4906bb55ae7997d78e3e",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9c56e9b7301f4906bb55ae7997d78e3e"
     },
     {
       "id": "op-1daa76742e40c49f4ee5133ae79ac15733d0ac10618374bfc1333d0c842154d9",
