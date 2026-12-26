@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T11:43:48.985Z",
-  "checkedAt": "2026-12-25T11:43:48.985Z",
-  "lastSuccessfulAt": "2026-12-25T11:43:48.985Z",
+  "generatedAt": "2026-12-26T11:13:19.006Z",
+  "checkedAt": "2026-12-26T11:13:19.006Z",
+  "lastSuccessfulAt": "2026-12-26T11:13:19.006Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 13 条最近快照",
-  "sourceCount": 30,
-  "sourceFailures": 4,
+  "statusMessage": "部分来源采集失败，显示 11 条最近快照",
+  "sourceCount": 27,
+  "sourceFailures": 1,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 43
+      "items": 44
     },
     {
       "id": "public-xjtu-energy-career",
@@ -77,9 +77,8 @@
     {
       "id": "public-sxqc-career",
       "name": "陕汽控股人才招聘",
-      "status": "failed",
-      "items": 0,
-      "error": "来源网络请求失败（ETIMEDOUT）。"
+      "status": "ok",
+      "items": 37
     },
     {
       "id": "public-xjtu-youth",
@@ -170,8 +169,9 @@
     {
       "id": "public-xjtu-library-events",
       "name": "西安交通大学图书馆活动",
-      "status": "ok",
-      "items": 39
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     },
     {
       "id": "public-xjtu-sports-events",
@@ -227,87 +227,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
       "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
-    {
-      "id": "op-1daa76742e40c49f4ee5133ae79ac15733d0ac10618374bfc1333d0c842154d9",
-      "type": "recruitment",
-      "title": "深圳新东方培训学校2027年校园招聘",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-22 18:30:00 至 2026-12-22 20:30:00。地点或参与方式：校外空中宣讲会（https://mp.weixin.qq.com/s/xVX5KHa063iOaf9CkK4Zvw）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1797935400,
-      "endsAt": 1797942600,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=5f10d6443b55461db72502dd6bb28b41",
-      "registrationUrl": "https://mp.weixin.qq.com/s/xVX5KHa063iOaf9CkK4Zvw"
-    },
-    {
-      "id": "op-f1c72dc4fee01c5585693c8a9441534336f672bacac0e81aa81a04b1f8f870ca",
-      "type": "recruitment",
-      "title": "北京平行线根源教育科技有限公司2027年校园招聘",
-      "description": "校内招聘会。时间：2026-12-23 16:10:00 至 2026-12-23 18:00:00。地点或参与方式：就创中心204报告厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1798013400,
-      "endsAt": 1798020000,
-      "registrationDeadline": null,
-      "venueName": "就创中心204报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.242425,
-      "longitude": 108.644175,
-      "coordinateSystem": "gcj02",
-      "locationKey": "1322e3ee54bf480114a697deda152ba6ae75ef87cf5a9186b9159279a8f489d7",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=40b0b5e8e2584a8f8cdd8c55a4f437f8",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=40b0b5e8e2584a8f8cdd8c55a4f437f8"
-    },
-    {
-      "id": "op-fff5bb4cb568874396e8fd87b14f7a1022d45b0d3e63512c494f92e9fce4a3b8",
-      "type": "recruitment",
-      "title": "康龙化成（北京）新药技术股份有限公司2027年校园招聘",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-23 17:00:00 至 2026-12-23 19:00:00。地点或参与方式：校外空中宣讲会（https://meeting.tencent.com/dm/eCXf56tSBUtI）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1798016400,
-      "endsAt": 1798023600,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=ad8b86d2c27a4b48b592c107bbcf7bc0",
-      "registrationUrl": "https://meeting.tencent.com/dm/eCXf56tSBUtI"
     },
     {
       "id": "op-982d12fcb1bdcca34c007b0e9a9120f55968003528a6d42a836e5c49f9c4a328",
@@ -470,6 +389,33 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=04479aae64284a3eb760bfaf769901d9",
       "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=04479aae64284a3eb760bfaf769901d9"
+    },
+    {
+      "id": "op-60da5c6cbfb3943e434dd8736e1355806c60563cc3999c0992ffb35361e666f7",
+      "type": "recruitment",
+      "title": "兵器工业总医院2027年校园招聘",
+      "description": "校内招聘会。时间：2026-12-30 14:10:00 至 2026-12-30 16:00:00。地点或参与方式：第一附属医院科教楼（东门旁）一楼0101教室。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "校内招聘会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线下"
+      ],
+      "startsAt": 1798611000,
+      "endsAt": 1798617600,
+      "registrationDeadline": null,
+      "venueName": "第一附属医院科教楼（东门旁）一楼0101教室",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": 34.66429,
+      "longitude": 109.215711,
+      "coordinateSystem": "gcj02",
+      "locationKey": "f4820b9cdafeb7bbf4df630ca5e2883aacb1708680c9b5140fb9f4fe85fe337f",
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=12d0588d54c34857b1e652f730ef068e",
+      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=12d0588d54c34857b1e652f730ef068e"
     },
     {
       "id": "op-2a7fccbb5259a8895d8f52fcf292a1c808a9eaec06222fcc000898f47d4efe6e",
