@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T11:13:19.006Z",
-  "checkedAt": "2026-12-26T11:13:19.006Z",
-  "lastSuccessfulAt": "2026-12-26T11:13:19.006Z",
+  "generatedAt": "2026-12-27T11:21:41.044Z",
+  "checkedAt": "2026-12-27T11:21:41.044Z",
+  "lastSuccessfulAt": "2026-12-27T11:21:41.044Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 11 条最近快照",
-  "sourceCount": 27,
+  "statusMessage": "部分来源采集失败，显示 8 条最近快照",
+  "sourceCount": 26,
   "sourceFailures": 1,
   "sourceHealth": [
     {
@@ -77,8 +77,9 @@
     {
       "id": "public-sxqc-career",
       "name": "陕汽控股人才招聘",
-      "status": "ok",
-      "items": 37
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ETIMEDOUT）。"
     },
     {
       "id": "public-xjtu-youth",
@@ -227,87 +228,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
       "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
-    {
-      "id": "op-982d12fcb1bdcca34c007b0e9a9120f55968003528a6d42a836e5c49f9c4a328",
-      "type": "recruitment",
-      "title": "晓禾科技（武汉）有限公司2027年校园招聘",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-24 15:00:00 至 2026-12-24 15:45:00。地点或参与方式：校外空中宣讲会（939-669-776）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1798095600,
-      "endsAt": 1798098300,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d663ca91847d4282990ecadd8e2d8460",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=d663ca91847d4282990ecadd8e2d8460"
-    },
-    {
-      "id": "op-47657c1323645f9ac0363ffb118caa34cc2e16a79bfb9e41ee34b21bc692d71e",
-      "type": "recruitment",
-      "title": "新东方西安总部2027届研后校园招聘专场宣讲会",
-      "description": "校内招聘会。时间：2026-12-24 16:10:00 至 2026-12-24 18:00:00。地点或参与方式：就创中心204报告厅。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1798099800,
-      "endsAt": 1798106400,
-      "registrationDeadline": null,
-      "venueName": "就创中心204报告厅",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.242425,
-      "longitude": 108.644175,
-      "coordinateSystem": "gcj02",
-      "locationKey": "1322e3ee54bf480114a697deda152ba6ae75ef87cf5a9186b9159279a8f489d7",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9017be5dee824b1391f18caeaf01da3b",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9017be5dee824b1391f18caeaf01da3b"
-    },
-    {
-      "id": "op-da78713ebdf9585bd853148df4906948e27b00ee5c8e63f7922884f6bcbfddbc",
-      "type": "recruitment",
-      "title": "与优秀同行方田教育西安交通大学专场宣讲会",
-      "description": "校内招聘会。时间：2026-12-24 16:10:00 至 2026-12-24 18:00:00。地点或参与方式：敏行楼1-3052。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1798099800,
-      "endsAt": 1798106400,
-      "registrationDeadline": null,
-      "venueName": "敏行楼1-3052",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.250812,
-      "longitude": 108.661243,
-      "coordinateSystem": "gcj02",
-      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=02f4311f9c6a4a6ea732d29fc1469eeb",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=02f4311f9c6a4a6ea732d29fc1469eeb"
     },
     {
       "id": "op-8ddcff30163b5f2d8cda70974253c39f560c7aca947930b827063086f5d353bd",
