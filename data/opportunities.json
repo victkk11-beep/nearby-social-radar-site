@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:21:41.044Z",
-  "checkedAt": "2026-12-27T11:21:41.044Z",
-  "lastSuccessfulAt": "2026-12-27T11:21:41.044Z",
+  "generatedAt": "2026-12-28T13:34:34.444Z",
+  "checkedAt": "2026-12-28T13:34:34.444Z",
+  "lastSuccessfulAt": "2026-12-28T13:34:34.444Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 8 条最近快照",
+  "statusMessage": "部分来源采集失败，显示 6 条最近快照",
   "sourceCount": 26,
-  "sourceFailures": 1,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -170,9 +170,8 @@
     {
       "id": "public-xjtu-library-events",
       "name": "西安交通大学图书馆活动",
-      "status": "failed",
-      "items": 0,
-      "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
+      "status": "ok",
+      "items": 39
     },
     {
       "id": "public-xjtu-sports-events",
@@ -228,60 +227,6 @@
       "sourceName": "西安交通大学就业招聘日历",
       "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
       "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
-    {
-      "id": "op-8ddcff30163b5f2d8cda70974253c39f560c7aca947930b827063086f5d353bd",
-      "type": "recruitment",
-      "title": "中山大学中山眼科中心2027年校园招聘",
-      "description": "校内招聘会。时间：2026-12-25 10:10:00 至 2026-12-25 12:00:00。地点或参与方式：敏行楼1-3052。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "校内招聘会",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线下"
-      ],
-      "startsAt": 1798164600,
-      "endsAt": 1798171200,
-      "registrationDeadline": null,
-      "venueName": "敏行楼1-3052",
-      "city": "西安",
-      "isOnline": false,
-      "latitude": 34.250812,
-      "longitude": 108.661243,
-      "coordinateSystem": "gcj02",
-      "locationKey": "31511e527655fb1e12c455e851fbcea8c0d721aabdad5078ea760b2f1b433f3f",
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=8a2ac7c25d51460cb60a92da92fe961f",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=8a2ac7c25d51460cb60a92da92fe961f"
-    },
-    {
-      "id": "op-d515478e6fb7cf5abe4746bc5728fce23aaac662e4f18810a537bacf049aa536",
-      "type": "recruitment",
-      "title": "新东方江苏省域27届校招研后空宣",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-25 15:00:00 至 2026-12-25 16:00:00。地点或参与方式：校外空中宣讲会（https://mp.weixin.qq.com/s/nBox0iuNHHYLUF_mG_yUZg）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1798182000,
-      "endsAt": 1798185600,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=a708b65939b74e038e992cc77737736a",
-      "registrationUrl": "https://mp.weixin.qq.com/s/nBox0iuNHHYLUF_mG_yUZg"
     },
     {
       "id": "op-5ff297b9ee33f113bbd3a26c25b6369bcb72ff6e4269d5984c25e2bdf45adaef",
