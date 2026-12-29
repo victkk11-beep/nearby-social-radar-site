@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T13:34:34.444Z",
-  "checkedAt": "2026-12-28T13:34:34.444Z",
-  "lastSuccessfulAt": "2026-12-28T13:34:34.444Z",
+  "generatedAt": "2026-12-29T12:56:30.216Z",
+  "checkedAt": "2026-12-29T12:56:30.216Z",
+  "lastSuccessfulAt": "2026-12-29T12:56:30.216Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 6 条最近快照",
-  "sourceCount": 26,
+  "sourceCount": 27,
   "sourceFailures": 0,
   "sourceHealth": [
     {
@@ -77,9 +77,8 @@
     {
       "id": "public-sxqc-career",
       "name": "陕汽控股人才招聘",
-      "status": "failed",
-      "items": 0,
-      "error": "来源网络请求失败（ETIMEDOUT）。"
+      "status": "ok",
+      "items": 37
     },
     {
       "id": "public-xjtu-youth",
@@ -139,7 +138,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 129
+      "items": 128
     },
     {
       "id": "public-xian-sports",
@@ -189,7 +188,7 @@
       "id": "public-xian-science",
       "name": "西安科普网活动",
       "status": "ok",
-      "items": 183
+      "items": 186
     },
     {
       "id": "public-xian-hightech-youth",
