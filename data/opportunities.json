@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T12:56:30.216Z",
-  "checkedAt": "2026-12-29T12:56:30.216Z",
-  "lastSuccessfulAt": "2026-12-29T12:56:30.216Z",
+  "generatedAt": "2026-12-30T12:07:51.065Z",
+  "checkedAt": "2026-12-30T12:07:51.065Z",
+  "lastSuccessfulAt": "2026-12-30T12:07:51.065Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 6 条最近快照",
   "sourceCount": 27,
@@ -188,7 +188,7 @@
       "id": "public-xian-science",
       "name": "西安科普网活动",
       "status": "ok",
-      "items": 186
+      "items": 187
     },
     {
       "id": "public-xian-hightech-youth",
