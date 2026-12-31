@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T12:07:51.065Z",
-  "checkedAt": "2026-12-30T12:07:51.065Z",
-  "lastSuccessfulAt": "2026-12-30T12:07:51.065Z",
+  "generatedAt": "2026-12-31T12:37:39.042Z",
+  "checkedAt": "2026-12-31T12:37:39.042Z",
+  "lastSuccessfulAt": "2026-12-31T12:37:39.042Z",
   "status": "degraded",
   "statusMessage": "部分来源采集失败，显示 6 条最近快照",
   "sourceCount": 27,
-  "sourceFailures": 0,
+  "sourceFailures": 1,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 44
+      "items": 75
     },
     {
       "id": "public-xjtu-energy-career",
@@ -77,8 +77,9 @@
     {
       "id": "public-sxqc-career",
       "name": "陕汽控股人才招聘",
-      "status": "ok",
-      "items": 37
+      "status": "failed",
+      "items": 0,
+      "error": "来源网络请求失败（ETIMEDOUT）。"
     },
     {
       "id": "public-xjtu-youth",
@@ -138,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 128
+      "items": 127
     },
     {
       "id": "public-xian-sports",
@@ -200,33 +201,6 @@
   ],
   "geocodeRemaining": 1,
   "items": [
-    {
-      "id": "op-ff0ea16905a099dc9bebb705b996f185b71ebd0234f9abea8702b8847c1993b8",
-      "type": "recruitment",
-      "title": "香港科技大学理学院环球海洋资源管理理学硕士项目招生宣讲会线上专场",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-19 18:00:00 至 2026-12-28 19:00:00。地点或参与方式：校外空中宣讲会（https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1797674400,
-      "endsAt": 1798455600,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=9e35e252ac6c4ef493d5bc6a00dc9760",
-      "registrationUrl": "https://d.xiumius.cn/board/v6/1zDRXK/1FW3yw?share_depth=1"
-    },
     {
       "id": "op-5ff297b9ee33f113bbd3a26c25b6369bcb72ff6e4269d5984c25e2bdf45adaef",
       "type": "recruitment",
@@ -306,6 +280,33 @@
       "sourceName": "钱学森学院官方活动",
       "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm",
       "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2776.htm"
+    },
+    {
+      "id": "op-90986692793609042f8b52cbdf830910f9c26e714584a9d7b6ee0b75036330db",
+      "type": "recruitment",
+      "title": "“暖冬送岗，职等你来” 西北五省高校2027届毕业生寒假空中双选会",
+      "description": "线上双选会。时间：2027-01-01 09:00:00 至 2027-02-28 17:00:00。地点或参与方式：线上双选会。",
+      "organizer": "西安交通大学就业招聘日历",
+      "category": "线上双选会",
+      "tags": [
+        "西安交通大学",
+        "校园招聘",
+        "线上"
+      ],
+      "startsAt": 1798765200,
+      "endsAt": 1803805200,
+      "registrationDeadline": null,
+      "venueName": null,
+      "city": "西安",
+      "isOnline": true,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": null,
+      "feeType": "free",
+      "sourceName": "西安交通大学就业招聘日历",
+      "sourceUrl": "https://cct.zhaopin.com/jobfair/jobfairDetails/19437",
+      "registrationUrl": "https://cct.zhaopin.com/jobfair/jobfairDetails/19437"
     },
     {
       "id": "op-e799484715ad44b667f10cb421ff71dd2a168c7ac2cf7429160df063f0311986",
