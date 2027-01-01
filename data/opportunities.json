@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T12:37:39.042Z",
-  "checkedAt": "2026-12-31T12:37:39.042Z",
-  "lastSuccessfulAt": "2026-12-31T12:37:39.042Z",
+  "generatedAt": "2027-01-01T13:04:22.895Z",
+  "checkedAt": "2027-01-01T13:04:22.895Z",
+  "lastSuccessfulAt": "2027-01-01T13:04:22.895Z",
   "status": "degraded",
-  "statusMessage": "部分来源采集失败，显示 6 条最近快照",
-  "sourceCount": 27,
-  "sourceFailures": 1,
+  "statusMessage": "部分来源采集失败，显示 9 条最近快照",
+  "sourceCount": 26,
+  "sourceFailures": 0,
   "sourceHealth": [
     {
       "id": "public-xjtu-meeting",
@@ -35,7 +35,7 @@
       "id": "public-xjtu-career",
       "name": "西安交通大学就业招聘日历",
       "status": "ok",
-      "items": 75
+      "items": 59
     },
     {
       "id": "public-xjtu-energy-career",
@@ -139,7 +139,7 @@
       "id": "public-xjtu-innovation",
       "name": "交大新闻网·创新港活动",
       "status": "ok",
-      "items": 127
+      "items": 128
     },
     {
       "id": "public-xian-sports",
@@ -199,35 +199,8 @@
       "error": "来源网络请求失败（UND_ERR_CONNECT_TIMEOUT）。"
     }
   ],
-  "geocodeRemaining": 1,
+  "geocodeRemaining": 5,
   "items": [
-    {
-      "id": "op-5ff297b9ee33f113bbd3a26c25b6369bcb72ff6e4269d5984c25e2bdf45adaef",
-      "type": "recruitment",
-      "title": "桃李未来2027届教师岗春招提前批空中宣讲会",
-      "description": "空中宣讲会（其他平台）。时间：2026-12-29 16:00:00 至 2026-12-29 18:00:00。地点或参与方式：校外空中宣讲会（410-980-642）。",
-      "organizer": "西安交通大学就业招聘日历",
-      "category": "空中宣讲会（其他平台）",
-      "tags": [
-        "西安交通大学",
-        "校园招聘",
-        "线上"
-      ],
-      "startsAt": 1798531200,
-      "endsAt": 1798538400,
-      "registrationDeadline": null,
-      "venueName": null,
-      "city": "西安",
-      "isOnline": true,
-      "latitude": null,
-      "longitude": null,
-      "coordinateSystem": null,
-      "locationKey": null,
-      "feeType": "free",
-      "sourceName": "西安交通大学就业招聘日历",
-      "sourceUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=04479aae64284a3eb760bfaf769901d9",
-      "registrationUrl": "https://job.xjtu.edu.cn/f/recruitmentFair/show?recruitmentFairId=04479aae64284a3eb760bfaf769901d9"
-    },
     {
       "id": "op-60da5c6cbfb3943e434dd8736e1355806c60563cc3999c0992ffb35361e666f7",
       "type": "recruitment",
@@ -334,6 +307,58 @@
       "registrationUrl": "http://dean.xjtu.edu.cn/info/1172/10715.htm"
     },
     {
+      "id": "op-fa23e6f00f4b825cc71aeb7423daf638b91e5ce40d93994de8b2583efa8e41b3",
+      "type": "lecture",
+      "title": "钱学森书院举办《钱班电气er的升学选择和就业前景》专题讲座",
+      "description": "5月16日下午，针对19级电气钱班学生面对升学和就业的选择困惑，为了同学们能更深刻更全面的了解评估后做好职业规划，钱学森书（学）院团工委和学业辅导中心在仲英楼B912举办《钱班电气er的升学选择和就业前景》专题讲座。本次讲座邀请西安交通大学未来技术学院副院长、电气学院教授王小华为同学们进行分享。 王小华老师解析往年电气学院的保研政策和介绍了今年未来技术学院的保研政策。并分享自己如何培养本硕博连读研究生的经历。他指导同学们在面临升学、就业等去向选择时应该考虑哪些方面的因素、应该准备哪些方面的条件。同时，他强调，对于个人来说，选择大于努力。他勉励同学们在关键得这几个月中，认真思考，利用好交大平台，抓住学科优势，从兴趣爱好出发最大化挖掘自身潜力，为今后创造无限可能。 最后，在场学生与王小华老师进行了深入交流。",
+      "organizer": "钱学森学院官方活动",
+      "category": null,
+      "tags": [
+        "西安交通大学",
+        "书院活动"
+      ],
+      "startsAt": 1810440000,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "仲英楼B912",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "480505ba710dd1db1dd57be972a89756eaa76bf5df5311218f773ade6ccebc10",
+      "feeType": "unknown",
+      "sourceName": "钱学森学院官方活动",
+      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1078/2885.htm",
+      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1078/2885.htm"
+    },
+    {
+      "id": "op-5f31980381519f3199cc74a9e0f23130247a451860c8231488d6de512a024822",
+      "type": "salon",
+      "title": "【青交说】钱学森书院举办“青交说”名师沙龙活动",
+      "description": "5月17日晚，由学生处和钱学森书院联合开展的“青交说”名师沙龙活动在仲英楼B917举行。西安交大数学与统计学院、20级数学试验班班主任林明华副教授做“闲聊几点数学课外”主题分享。 林教授首先进行了简短的自我介绍。陕西师范大学毕业后，进入里贾纳大学，后在加拿大滑铁卢大学攻读博士，之后分别任职于加拿大维多利亚大学（博士后）和上海大学。2020年加入西安交通大学数学与统计学院，主要研究兴趣在于矩阵分析及其应用。 林教授以华罗庚矩阵和华罗庚行列不等式之间的关系作为引入点，通过分析自己感兴趣的数学问题说明如何利用矩阵分析研究多项式解析理论。对于立志从事数学研究的同学，林教授根据自己的经验为大家提出几点建议，包括提问题能力的培养、解问题的训练和对类比的珍视。 讲座最后，林教授引用大卫•希尔伯特的名言，“我们的学科就像鲜花盛开的大花园，美不胜收”，希望同学们能够“选你所爱，爱你所选”，对数学始终保持热忱和激情。 通过本次沙龙活动，同学们对从事数学研究有了更为深入的理解，获益颇丰。",
+      "organizer": "钱学森学院官方活动",
+      "category": null,
+      "tags": [
+        "西安交通大学",
+        "书院活动"
+      ],
+      "startsAt": 1810526400,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "仲英楼B917",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "f6237b5ada7b48f227bfe3d0be1d81a7e6d861bd366204a43a87de2f320ea931",
+      "feeType": "unknown",
+      "sourceName": "钱学森学院官方活动",
+      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1078/2903.htm",
+      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1078/2903.htm"
+    },
+    {
       "id": "op-8d9d483c8562977d88ec3dbd4db178776670d7f7bb18796d53b981d53732cf74",
       "type": "competition",
       "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
@@ -357,6 +382,58 @@
       "sourceName": "交大青年之声",
       "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
       "registrationUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820"
+    },
+    {
+      "id": "op-f205779ad76dd742ed2339c2d4a328174557da26f95fe7b211034eb05a764a34",
+      "type": "salon",
+      "title": "【新生养成教育】钱学森书院举办校友分享会",
+      "description": "为了让同学们对创新创业有更深的了解，10月14日，钱学森书院在仲英楼B905举办校友分享会，91级少年班校友赵清华出席此次分享会。 讲座伊始，赵清华校友讲述创业故事，分享成功经验。在西安交通大学毕业后，她前往美国洛杉矶攻读博士学位并创办2RedBeans（两颗红豆）公司。该公司的目标是提升全球华人的幸福力，现已成为全球最大的交友平台之一。 赵清华校友主要从事业上、生活上的感悟两方面进行分享。在事业上，她强调思维方式的重要性，讲解了“复利效应，长期主义”和“第一性原理，批判性思维”，告诉我们要看到事物的发展趋势和本质，而不是汲汲于当下，汲汲于表面。 在生活上，赵清华校友从“无所不在的巴普洛原则”、“恋爱的简单原则”、“寻找伴侣的科学方法”以及“游戏化你的人生”四个具体方面讲述如何科学地谈恋爱和生活，拥有幸福人生，同学们对此兴趣浓厚，与赵清华校友展开热烈讨论。赵清华校友还向同学们简要介绍了公司的概况，包括“未来发展计划”和“产品”，让同学们对自主创业有了更加深入的了解。 最后，赵清华校友为同学们解答了“如何与他人相处”，“国内外工作环境差别”等问题。本次分享拓展了同学们的视野，对同学们规划自己的职业生涯、平衡恋爱与生活有重要的指导作用。",
+      "organizer": "钱学森学院官方活动",
+      "category": null,
+      "tags": [
+        "西安交通大学",
+        "书院活动"
+      ],
+      "startsAt": 1823486400,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "仲英楼B905",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "06d64b5aaaaa5babb404dc858a21bd63976c70bcd645ffb4c58af585aa33bc66",
+      "feeType": "unknown",
+      "sourceName": "钱学森学院官方活动",
+      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1077/2575.htm",
+      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1077/2575.htm"
+    },
+    {
+      "id": "op-2e01be15e09b9a2c96bbff3e8b9e3be7cfd46a73532b386cf7a8e36872176c15",
+      "type": "lecture",
+      "title": "“从少年，向未来”拔尖创新人才培养高层论坛暨 西安交通大学少年班创立40周年大会举办",
+      "description": "11月29日，“从少年，向未来”——拔尖创新人才培养高层论坛暨西安交通大学少年班创立40周年大会在西安交通大学兴庆校区举行。西安交通大学校长、中国工程院院士张立群，西安交通大学西迁老教授李能贵、胡奈赛，陕西省教育厅副厅长何玉麒、陕西省教育学会会长张新民，中国科学技术大学党委常委、组织部部长申成龙，西安交通大学原副校长程光旭，校党委常委、组织部部长周远出席活动。少年班校友、校内任课教师代表，兄弟院校、中学代表等近500名嘉宾共同参会。大会由西安交通大学校长助理单文华主持。 大会在庄严的国歌声中拉开帷幕。单文华代表学校向与会的各级领导、校友代表、教师代表和广大师生表示热烈欢迎，向一直以来关心、支持学校发展的单位和社会各界表示衷心感谢。 活动现场，中央新闻纪录电影制片厂“发现之旅”频道团队为少年班创立40周年录制的“从少年，向未来”主题纪录片正式发布。该片展现了西安交大少年班创立40年来关于教育教学改革的探索之路，生动呈现了少年班学生的成长轨迹与精神面貌。 菲尔兹奖得主、世界著名数学家丘成桐先生进行视频致辞，他期待西安交大少年班继续发挥示范引领作用，为国家的拔尖创新人才培养体系建设贡献经验。中国科学院院士、西安交大“珠峰计划”导师施一公、薛其坤以视频的方式送来真挚祝福与深切嘱托，希望少年班学子在科研道路上敢于质疑、不惧困难，实现从“0”到“1”的创新突破，并在个人成长中厚植家国情怀，勇担时代使命。 何玉麒在讲话中肯定了西安交大少年班40年来为陕西教育事业和国家人才培养作出的重要贡献，希望西安交大坚持立德树人根本任务，继续深化教育教学改革，培养更多拔尖创新人才，助力教育强国建设。 张新民表示，陕西省教育学会将以此为契机，继续深化与西安交大的战略合作，共同探索拔尖创新人才早期培养的新路径，推动全省基础教育、基础教育与高等教育衔接高质量发展。 申成龙指出，40年来，西安交大少年班培养了一大批基础扎实、能力突出、富有创新精神的优秀人才，赢得了社会各界的广泛赞誉。作为国内早期探索少年英才培养的先行者，中国科大少年班学院与西安交通大学少年班共同肩负着“早出人才、出好人才”的光荣使命，双方将加强交流与合作，为全面推进中国式现代化贡献教育力量。 西安交大钱学森学院常务副院长杨森作少年班40周年办学情况汇报，全面展示了交大少年班在课程体系构建、师资队伍建设、学子培养等领域取得的丰硕成果。他表示，钱学森学院将继续坚持以钱学森“集大成、得智慧”的教育理念为指引，打破学科界限，以更开放的视野、更系统的布局、更坚定的信念，推动少年班事业焕发新的活力。 为凝聚校友力量、助力学院高质量发展，大会现场举行了钱学森学院校友会、钱学森学院发展基金启动仪式。校友关系发展部主任许佳辉宣读关于同意成立钱学森学院校友会的批复，并向校友会代表颁发校友证书、授旗。 1989级少年班校友陈曦、2012级少年班校友郭人杰，2020级少年班学生任真分别代表校友和在校生发言。海内外少年班校友也通过视频祝福的形式，表达了对母校的感恩之情与美好祝愿。 少年班教师代表李红分享了自己在育人历程中的感动与坚守，传递了对教育事业的赤诚与热爱。 四十载育桃李，四十年铸师魂。张立群为少年班教师代表颁发纪念证书及徽章，致敬他们“因材施教、笃学育人”的教育初心。 张立群在总结致辞中指出，四十年的实践启示我们，真正的教育创新，必须尊重学生个性和潜能、遵循教育规律、面向未来需要。从少年班出发，西安交大已构建起“强基—卓越—交叉”拔尖创新人才培养三级学科体系、“学段衔接—本研贯通—产教融合”培养模式体系，形成了多元化、多层级的拔尖创新人才培养方阵和涵盖选拔、培养、评价与发展的全链条育人机制，构筑起面向未来、开放协同的人才培养新格局，为中国教育改革积累了宝贵经验，贡献了交大智慧。 张立群指出，教育必须主动应变、科学求变，着力培养能",
+      "organizer": "钱学森学院官方活动",
+      "category": null,
+      "tags": [
+        "西安交通大学",
+        "书院活动"
+      ],
+      "startsAt": 1827460800,
+      "endsAt": null,
+      "registrationDeadline": null,
+      "venueName": "西安交通大学兴庆校区",
+      "city": "西安",
+      "isOnline": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinateSystem": null,
+      "locationKey": "ea88fcb691cfe6ba5068552bdce716afb4eee66b0facb08707505682b1c89059",
+      "feeType": "unknown",
+      "sourceName": "钱学森学院官方活动",
+      "sourceUrl": "https://bjb.xjtu.edu.cn/info/1010/4297.htm",
+      "registrationUrl": "https://bjb.xjtu.edu.cn/info/1010/4297.htm"
     }
   ],
   "center": {
